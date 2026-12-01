@@ -1,5 +1,9 @@
 import XCTest
+#if os(macOS)
+@testable import AccessicookMac
+#else
 @testable import Accessicook
+#endif
 
 final class UserStateTests: XCTestCase {
     private var suiteName = ""

@@ -1,11 +1,17 @@
 import SwiftUI
 
-enum AppTab: String {
-    case browse, search, favorites, more
+struct ContentView: View {
+    var body: some View {
+        #if os(macOS)
+        MacContentView()
+        #else
+        PhoneContentView()
+        #endif
+    }
 }
 
 /// Four tabs, each with a text label, so VoiceOver can land on them directly.
-struct ContentView: View {
+struct PhoneContentView: View {
     @SceneStorage("Accessicook.selectedTab") private var tabName: String = AppTab.browse.rawValue
 
     private var tab: Binding<String> { $tabName }
@@ -37,7 +43,7 @@ struct MoreView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
-                    Text("On this iPhone")
+                    Text("On this \(Device.name)")
                         .font(.title2.weight(.bold))
                         .accessibilityAddTraits(.isHeader)
                     NavigationLink(value: Route.settings) {

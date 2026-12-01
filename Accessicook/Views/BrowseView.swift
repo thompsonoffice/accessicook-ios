@@ -46,7 +46,7 @@ struct BrowseView: View {
                 }
             }
             .navigationTitle("Accessicook")
-            .tint(Color(uiColor: .label))
+            .tint(Color.accLabel)
             .accessicookDestinations()
         }
     }
@@ -74,7 +74,7 @@ struct CategoryView: View {
         }
         .navigationTitle(category.name)
         .inlineTitle()
-        .tint(Color(uiColor: .label))
+        .tint(Color.accLabel)
     }
 }
 
@@ -112,7 +112,7 @@ struct RecentsView: View {
                 }
                 Section {
                     Button("Clear Recently Viewed", role: .destructive) { recents.removeAll() }
-                        .accessibilityHint("Removes every recently viewed page from this iPhone.")
+                        .accessibilityHint("Removes every recently viewed page from this \(Device.name).")
                 }
             }
         }

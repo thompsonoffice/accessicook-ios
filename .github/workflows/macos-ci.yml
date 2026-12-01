@@ -1,0 +1,88 @@
+# Builds Accessicook for Mac and runs unit tests. No signing and no upload.
+name: macOS build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: macos-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Use the newest installed Xcode
+        run: |
+          shopt -s nullglob
+          candidates=(/Applications/Xcode_*.app)
+          if [ ${#candidates[@]} -eq 0 ]; then
+            XCODE=/Applications/Xcode.app
+          else
+            XCODE=$(printf '%s\n' "${candidates[@]}" | sort -V | tail -1)
+          fi
+          echo "Using $XCODE"
+          sudo xcode-select -s "$XCODE/Contents/Developer"
+          xcodebuild -version
+
+      - name: Check bundled JSON matches the book
+        run: |
+          python3 tools/export_cookbook.py
+          git diff --exit-code -- Accessicook/Resources/accessicook-data.json
+
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen xcbeautify
+          xcodegen generate
+
+      - name: Build and run Mac unit tests
+        run: |
+          set -o pipefail
+          mkdir -p build
+          xcodebuild test \
+            -project Accessicook.xcodeproj \
+            -scheme AccessicookMac \
+            -destination "platform=macOS" \
+            -resultBundlePath build/AccessicookMac.xcresult \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            2>&1 | tee build/xcodebuild-mac.log | xcbeautify --renderer github-actions
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: AccessicookMac-test-results
+          path: |
+            build/AccessicookMac.xcresult
+            build/xcodebuild-mac.log
+          if-no-files-found: warn
+
+      - name: Build an unsigned Debug app for screenshots
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -project Accessicook.xcodeproj -scheme AccessicookMac -configuration Debug \
+            -destination "platform=macOS" \
+            -derivedDataPath build/DerivedData-shots \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO | xcbeautify --renderer github-actions
+          APP=$(find build/DerivedData-shots -name 'Accessicook.app' -type d | head -1)
+          echo "Found $APP"
+          mkdir -p build/mac-screenshots
+          scripts/macos_screenshots.sh "$APP" build/mac-screenshots
+
+      - name: Upload Mac screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Accessicook-mac-screenshots
+          path: build/mac-screenshots
+          if-no-files-found: warn

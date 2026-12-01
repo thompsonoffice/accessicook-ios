@@ -10,11 +10,11 @@ enum TextSizeOption: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .system: return "Use iPhone setting"
+        case .system: return "Use \(Device.name) setting"
         case .xSmall: return "Extra small"
         case .small: return "Small"
         case .medium: return "Medium"
-        case .large: return "Large (iPhone default)"
+        case .large: return "Large (\(Device.name) default)"
         case .xLarge: return "Extra large"
         case .xxLarge: return "Extra extra large"
         case .xxxLarge: return "Extra extra extra large"
@@ -63,10 +63,10 @@ struct SettingsView: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Text size")
                             .font(.body.weight(.semibold))
-                            .foregroundStyle(Color(uiColor: .label))
+                            .foregroundStyle(Color.accLabel)
                         Text(textSize.title)
                             .font(.body)
-                            .foregroundStyle(Color(uiColor: .label))
+                            .foregroundStyle(Color.accLabel)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
@@ -76,7 +76,7 @@ struct SettingsView: View {
                     .font(.body)
                     .fixedSize(horizontal: false, vertical: true)
                     .accessibilityLabel("Text size sample. Heat the oven to 425 degrees F, then bake until the center feels set.")
-                Text("Every screen uses Dynamic Type. Use iPhone setting follows Settings, Accessibility, Display and Text Size. This includes the largest accessibility sizes.")
+                Text(Device.textSizeHelp)
                     .font(.body)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -86,16 +86,16 @@ struct SettingsView: View {
                     .font(.title2.weight(.bold))
                     .accessibilityAddTraits(.isHeader)
                 LabeledStatus(title: "Increase Contrast",
-                              value: contrast == .increased ? "On" : "Off, using the iPhone setting")
+                              value: contrast == .increased ? "On" : "Off, using the \(Device.name) setting")
                 LabeledStatus(title: "Reduce Motion",
-                              value: reduceMotion ? "On" : "Off, using the iPhone setting")
-                Text("Accessicook follows Increase Contrast, Bold Text, Reduce Motion, Differentiate Without Color, and Dark Mode from iPhone Settings. It does not replace those switches.")
+                              value: reduceMotion ? "On" : "Off, using the \(Device.name) setting")
+                Text("Accessicook follows Increase Contrast, Bold Text, Reduce Motion, Differentiate Without Color, and Dark Mode from \(Device.settingsName). It does not replace those switches.")
                     .font(.body)
                     .fixedSize(horizontal: false, vertical: true)
             }
 
             Section {
-                Text("Saved on This iPhone")
+                Text("Saved on This \(Device.name)")
                     .font(.title3.weight(.bold))
                     .accessibilityAddTraits(.isHeader)
                 if recents.keys.isEmpty && favorites.keys.isEmpty {
@@ -109,7 +109,7 @@ struct SettingsView: View {
                 if !favorites.keys.isEmpty {
                     Button("Remove All Favorites (\(favorites.keys.count))", role: .destructive) { confirmFavorites = true }
                 }
-                Text("Favorites, recently viewed pages, and the text size setting stay on this iPhone. Nothing is sent anywhere.")
+                Text("Favorites, recently viewed pages, and the text size setting stay on this \(Device.name). Nothing is sent anywhere.")
                     .font(.body)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -138,7 +138,7 @@ struct TextSizePickerView: View {
                     HStack(spacing: 12) {
                         Text(option.title)
                             .font(.body)
-                            .foregroundStyle(Color(uiColor: .label))
+                            .foregroundStyle(Color.accLabel)
                             .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                             .fixedSize(horizontal: false, vertical: true)
                         if textSize == option {

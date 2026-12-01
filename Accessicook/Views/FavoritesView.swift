@@ -12,7 +12,7 @@ struct FavoritesView: View {
         NavigationStack {
             List {
                 if saved.isEmpty {
-                    Text("No favorites yet. Open a recipe or lesson and choose Favorite. Favorites stay on this iPhone.")
+                    Text("No favorites yet. Open a recipe or lesson and choose Favorite. Favorites stay on this \(Device.name).")
                         .font(.body)
                         .fixedSize(horizontal: false, vertical: true)
                 } else {
@@ -45,7 +45,7 @@ struct FavoritesView: View {
                 .buttonStyle(.plain)
                 .highContrastFill()
                 .padding()
-                .background(Color(uiColor: .systemBackground))
+                .background(Color.accBackground)
             }
             .navigationTitle("Favorites")
             .accessicookDestinations()

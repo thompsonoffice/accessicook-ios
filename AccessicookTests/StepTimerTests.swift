@@ -1,5 +1,9 @@
 import XCTest
+#if os(macOS)
+@testable import AccessicookMac
+#else
 @testable import Accessicook
+#endif
 
 final class StepTimerTests: XCTestCase {
     func testParsesASingleDuration() {

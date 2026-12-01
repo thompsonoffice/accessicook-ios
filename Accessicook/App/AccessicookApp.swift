@@ -1,5 +1,7 @@
 import SwiftUI
+#if os(iOS)
 import UIKit
+#endif
 
 extension CookbookStore: ObservableObject {}
 
@@ -7,27 +9,41 @@ extension CookbookStore: ObservableObject {}
 struct AccessicookApp: App {
     @StateObject private var favorites: FavoritesStore
     @StateObject private var recents: RecentsStore
+    @StateObject private var navigation: AppNavigation
     private let defaults: UserDefaults
     private let loaded: Result<CookbookStore, Error>
 
     init() {
+        #if os(iOS)
         AccessicookApp.configureOpaqueBars()
+        #endif
         let defaults = AccessicookApp.makeDefaults()
         self.defaults = defaults
-        _favorites = StateObject(wrappedValue: FavoritesStore(defaults: defaults))
-        _recents = StateObject(wrappedValue: RecentsStore(defaults: defaults))
+        let favoritesStore = FavoritesStore(defaults: defaults)
+        let recentsStore = RecentsStore(defaults: defaults)
+        if let scene = ScreenshotLaunch.scene {
+            let sample = ["breakfast/pancakes", "breakfast/omelette", "breakfast/bacon"].map(SavedKey.recipe)
+            if scene == "favorites" { sample.forEach { favoritesStore.toggle($0) } }
+            if scene == "browse" || scene == "favorites" { sample.reversed().forEach { recentsStore.record($0) } }
+        }
+        _favorites = StateObject(wrappedValue: favoritesStore)
+        _recents = StateObject(wrappedValue: recentsStore)
+        _navigation = StateObject(wrappedValue: AppNavigation(tab: ScreenshotLaunch.tab))
         loaded = Result { try CookbookStore.loadBundled() }
     }
 
     /// UI tests launch with -AccessicookUITesting so they start from a clean, separate store
     /// and never touch real favorites.
     private static func makeDefaults() -> UserDefaults {
-        guard ProcessInfo.processInfo.arguments.contains("-AccessicookUITesting"),
-              let suite = UserDefaults(suiteName: "AccessicookUITesting") else { return .standard }
-        suite.removePersistentDomain(forName: "AccessicookUITesting")
+        let arguments = ProcessInfo.processInfo.arguments
+        let suiteName = arguments.contains("-AccessicookUITesting") ? "AccessicookUITesting"
+            : (ScreenshotLaunch.scene != nil ? "AccessicookScreenshot" : nil)
+        guard let suiteName, let suite = UserDefaults(suiteName: suiteName) else { return .standard }
+        suite.removePersistentDomain(forName: suiteName)
         return suite
     }
 
+    #if os(iOS)
     /// Opaque bars with the label color, so unselected tab and title text clears the contrast audit.
     private static func configureOpaqueBars() {
         let tab = UITabBarAppearance()
@@ -48,6 +64,7 @@ struct AccessicookApp: App {
         UINavigationBar.appearance().standardAppearance = navigation
         UINavigationBar.appearance().scrollEdgeAppearance = navigation
     }
+    #endif
 
     var body: some Scene {
         WindowGroup {
@@ -57,13 +74,33 @@ struct AccessicookApp: App {
                     .environmentObject(store)
                     .environmentObject(favorites)
                     .environmentObject(recents)
+                    .environmentObject(navigation)
                     .defaultAppStorage(defaults)
+                    #if os(macOS)
+                    .onAppear { MacScreenshot.captureIfRequested() }
+                    #endif
             case .failure(let error):
                 Text("Accessicook could not load its recipes. \(error.localizedDescription)")
                     .font(.body)
                     .padding()
             }
         }
+        #if os(macOS)
+        .defaultSize(width: 1100, height: 740)
+        .commands {
+            CommandGroup(replacing: .newItem) {}
+            CommandMenu("Go") {
+                ForEach(AppTab.allCases, id: \.self) { tab in
+                    Button(tab.title) { navigation.tab = tab }
+                        .keyboardShortcut(tab.shortcut, modifiers: .command)
+                }
+            }
+            CommandGroup(after: .textEditing) {
+                Button("Search") { navigation.tab = .search }
+                    .keyboardShortcut("f", modifiers: .command)
+            }
+        }
+        #endif
     }
 }
 

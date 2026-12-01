@@ -8,7 +8,7 @@ extension View {
     }
 
     func inlineTitle() -> some View {
-        navigationBarTitleDisplayMode(.inline)
+        compactNavigationTitle()
     }
 }
 
@@ -97,7 +97,7 @@ struct DetailSection<Content: View>: View {
         VStack(alignment: .leading, spacing: 8) {
             Text(title)
                 .font(.title2.weight(.bold))
-                .foregroundStyle(Color(uiColor: .label))
+                .foregroundStyle(Color.accLabel)
                 .accessibilityAddTraits(.isHeader)
                 .fixedSize(horizontal: false, vertical: true)
             content
@@ -112,7 +112,7 @@ struct BodyText: View {
     var body: some View {
         Text(text)
             .font(.body)
-            .foregroundStyle(Color(uiColor: .label))
+            .foregroundStyle(Color.accLabel)
             .frame(maxWidth: .infinity, alignment: .leading)
             .fixedSize(horizontal: false, vertical: true)
     }
@@ -151,7 +151,7 @@ struct FavoriteButton: View {
         .highContrastFill()
         .accessibilityHint(isOn
                            ? "Removes \(entry.title) from Favorites."
-                           : "Adds \(entry.title) to Favorites. Saved on this iPhone only.")
+                           : "Adds \(entry.title) to Favorites. Saved on this \(Device.name) only.")
         .accessibilityIdentifier("favoriteButton")
     }
 }
@@ -273,7 +273,7 @@ struct BlockStack: View {
                 Link(destination: url) {
                     Text(linkLabel(url))
                         .font(.body)
-                        .foregroundStyle(Color(uiColor: .label))
+                        .foregroundStyle(Color.accLabel)
                         .underline()
                         .fixedSize(horizontal: false, vertical: true)
                         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
@@ -308,8 +308,8 @@ struct BlockStack: View {
 struct HighContrastFill: ViewModifier {
     func body(content: Content) -> some View {
         content
-            .foregroundStyle(Color(uiColor: .systemBackground))
-            .background(Color(uiColor: .label))
+            .foregroundStyle(Color.accBackground)
+            .background(Color.accLabel)
             .clipShape(RoundedRectangle(cornerRadius: 12))
     }
 }
@@ -341,11 +341,11 @@ struct LargeTextButton: View {
             .frame(maxWidth: .infinity, minHeight: 60)
             .padding(.vertical, 8)
             .padding(.horizontal, 12)
-            .foregroundStyle(prominent ? Color(uiColor: .systemBackground) : Color(uiColor: .label))
-            .background(prominent ? Color(uiColor: .label) : Color(uiColor: .systemBackground))
+            .foregroundStyle(prominent ? Color.accBackground : Color.accLabel)
+            .background(prominent ? Color.accLabel : Color.accBackground)
             .overlay {
                 RoundedRectangle(cornerRadius: 14)
-                    .strokeBorder(Color(uiColor: .label), lineWidth: prominent ? 0 : 3)
+                    .strokeBorder(Color.accLabel, lineWidth: prominent ? 0 : 3)
                     .allowsHitTesting(false)
                     .accessibilityHidden(true)
             }
