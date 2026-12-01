@@ -2,7 +2,7 @@ import SwiftUI
 
 struct SearchView: View {
     @EnvironmentObject private var store: CookbookStore
-    @State private var query = ""
+    @State private var query = ScreenshotLaunch.searchText
     @State private var categoryID = SearchView.allCategories
     @State private var announceTask: Task<Void, Never>?
 
@@ -53,11 +53,8 @@ struct SearchView: View {
                     }
                 }
             }
-            .searchable(text: $query,
-                        placement: .navigationBarDrawer(displayMode: .always),
-                        prompt: "Search")
+            .accessicookSearchable(text: $query)
             .autocorrectionDisabled()
-            .textInputAutocapitalization(.never)
             .navigationTitle("Search")
             .accessicookDestinations()
             .onChange(of: query) { _, _ in announceCount() }

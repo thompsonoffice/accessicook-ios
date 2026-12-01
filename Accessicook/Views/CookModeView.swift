@@ -1,5 +1,4 @@
 import SwiftUI
-import UIKit
 
 /// One step at a time, with large buttons. VoiceOver is told the step each time it changes.
 struct CookModeView: View {
@@ -153,11 +152,11 @@ private struct CookStepsView: View {
             .id(index)
         }
         .onAppear {
-            UIApplication.shared.isIdleTimerDisabled = true
+            KeepAwake.set(true)
             announceStep(canceledTimer: false)
         }
         .onDisappear {
-            UIApplication.shared.isIdleTimerDisabled = false
+            KeepAwake.set(false)
             timer.cancel()
         }
         .onChange(of: scenePhase) { _, phase in
@@ -165,7 +164,7 @@ private struct CookStepsView: View {
         }
         .onChange(of: timer.didFinish) { _, finished in
             if finished {
-                UINotificationFeedbackGenerator().notificationOccurred(.success)
+                Haptics.success()
                 AccessibilityNotification.Announcement("Timer finished.").post()
             }
         }

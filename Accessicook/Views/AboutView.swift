@@ -15,7 +15,7 @@ struct AboutView: View {
             VStack(alignment: .leading, spacing: 24) {
                 Text("About Accessicook")
                     .font(.largeTitle.weight(.bold))
-                    .foregroundStyle(Color(uiColor: .label))
+                    .foregroundStyle(Color.accLabel)
                     .accessibilityAddTraits(.isHeader)
                     .fixedSize(horizontal: false, vertical: true)
                 DetailSection("What this is") {
@@ -40,7 +40,7 @@ struct AboutView: View {
                 }
                 DetailSection("How to cook from the app") {
                     BodyText("Browse by category, or search. Open a recipe and use the headings rotor to jump to Ingredients or Steps. Cook step by step reads one step at a time, with large Next and Previous buttons, and can start a timer when a step gives a time.")
-                    BodyText("Favorite and Recently Viewed are saved on this iPhone only.")
+                    BodyText("Favorite and Recently Viewed are saved on this \(Device.name) only.")
                 }
                 DetailSection("Privacy") {
                     BodyText("Accessicook collects no data. It is a paid app. The price is $3.99 on the App Store. There is nothing else to buy inside the app, and no link to buy it somewhere else.")
@@ -53,9 +53,9 @@ struct AboutView: View {
             .padding()
             .frame(maxWidth: 800, alignment: .leading)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(uiColor: .systemBackground))
+            .background(Color.accBackground)
         }
-        .background(Color(uiColor: .systemBackground))
+        .background(Color.accBackground)
         .navigationTitle("About")
         .inlineTitle()
     }
@@ -69,10 +69,10 @@ struct LabeledFact: View {
         VStack(alignment: .leading, spacing: 2) {
             Text(label)
                 .font(.body.weight(.semibold))
-                .foregroundStyle(Color(uiColor: .label))
+                .foregroundStyle(Color.accLabel)
             Text(value)
                 .font(.body)
-                .foregroundStyle(Color(uiColor: .label))
+                .foregroundStyle(Color.accLabel)
                 .fixedSize(horizontal: false, vertical: true)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -96,9 +96,9 @@ struct PrivacyPolicyView: View {
             .padding()
             .frame(maxWidth: 800, alignment: .leading)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(uiColor: .systemBackground))
+            .background(Color.accBackground)
         }
-        .background(Color(uiColor: .systemBackground))
+        .background(Color.accBackground)
         .navigationTitle("Privacy Policy")
         .inlineTitle()
     }
