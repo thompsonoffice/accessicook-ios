@@ -24,7 +24,7 @@ extension Color {
         #if os(macOS)
         Color(nsColor: .labelColor)
         #else
-        Color.accLabel
+        Color(uiColor: .label)
         #endif
     }
 
@@ -33,7 +33,7 @@ extension Color {
         #if os(macOS)
         Color(nsColor: .windowBackgroundColor)
         #else
-        Color.accBackground
+        Color(uiColor: .systemBackground)
         #endif
     }
 }
