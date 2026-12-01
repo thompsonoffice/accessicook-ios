@@ -164,7 +164,7 @@ private struct CookStepsView: View {
         }
         .onChange(of: timer.didFinish) { _, finished in
             if finished {
-                UINotificationFeedbackGenerator().notificationOccurred(.success)
+                Haptics.success()
                 AccessibilityNotification.Announcement("Timer finished.").post()
             }
         }

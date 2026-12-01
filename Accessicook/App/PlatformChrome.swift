@@ -84,6 +84,17 @@ enum KeepAwake {
     #endif
 }
 
+/// A short tap when a timer finishes. The Mac uses the trackpad's haptic if there is one.
+enum Haptics {
+    static func success() {
+        #if os(macOS)
+        NSHapticFeedbackManager.defaultPerformer.perform(.levelChange, performanceTime: .default)
+        #else
+        UINotificationFeedbackGenerator().notificationOccurred(.success)
+        #endif
+    }
+}
+
 /// The four places the app is organized around. iPhone shows them as tabs, Mac as a sidebar.
 enum AppTab: String, Hashable, CaseIterable {
     case browse, search, favorites, more
