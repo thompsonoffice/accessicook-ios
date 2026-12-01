@@ -34,51 +34,71 @@ jobs:
           brew install xcodegen xcbeautify
           xcodegen generate
 
+      - name: Import Mac App Store signing materials
+        env:
+          MAC_DIST_P12: ${{ secrets.MAC_DIST_P12 }}
+          MAC_DIST_P12_PASSWORD: ${{ secrets.MAC_DIST_P12_PASSWORD }}
+          MAC_INSTALLER_P12: ${{ secrets.MAC_INSTALLER_P12 }}
+          MAC_INSTALLER_P12_PASSWORD: ${{ secrets.MAC_INSTALLER_P12_PASSWORD }}
+          MAC_PROVISIONING_PROFILE: ${{ secrets.ACCESSICOOK_MAC_PROVISIONING_PROFILE }}
+        run: bash scripts/import_mac_signing.sh
+
+      - name: Archive for the Mac App Store
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -o pipefail
+          mkdir -p build
+          xcodebuild archive \
+            -project Accessicook.xcodeproj -scheme AccessicookMac -configuration Release \
+            -destination "generic/platform=macOS" \
+            -archivePath build/AccessicookMac.xcarchive \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY="3rd Party Mac Developer Application" \
+            PROVISIONING_PROFILE_SPECIFIER="Mac App Store com.thompsonoffice.accessicook" \
+            CURRENT_PROJECT_VERSION="${{ github.run_number }}" | xcbeautify
+
+      - name: Export the signed package
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          set -o pipefail
+          mkdir -p build/export-mac
+          sed "s/TEAM_ID_PLACEHOLDER/$APPLE_TEAM_ID/" scripts/ExportOptions-mac.plist > build/ExportOptions-mac.plist
+          xcodebuild -exportArchive \
+            -archivePath build/AccessicookMac.xcarchive \
+            -exportOptionsPlist build/ExportOptions-mac.plist \
+            -exportPath build/export-mac
+          ls -la build/export-mac
+          shopt -s nullglob
+          pkgs=(build/export-mac/*.pkg)
+          if [ ${#pkgs[@]} -eq 0 ]; then
+            echo "No .pkg was exported" >&2
+            exit 1
+          fi
+          echo "PKG=${pkgs[0]}" >> "$GITHUB_ENV"
+
       - name: Write the App Store Connect API key
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
         run: |
-          mkdir -p "$RUNNER_TEMP/asc"
-          printf '%s' "$ASC_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey_${ASC_KEY_ID}.p8"
+          mkdir -p "$HOME/.appstoreconnect/private_keys"
+          printf '%s' "$ASC_KEY_P8" > "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          chmod 600 "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
 
-      - name: Archive (cloud-managed signing through the API key)
+      - name: Upload the package to App Store Connect
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
-          set -o pipefail
-          xcodebuild archive \
-            -project Accessicook.xcodeproj -scheme AccessicookMac -configuration Release \
-            -destination "generic/platform=macOS" \
-            -archivePath build/AccessicookMac.xcarchive \
-            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic \
-            CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey_${ASC_KEY_ID}.p8" \
-            -authenticationKeyID "$ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$ASC_ISSUER_ID" | xcbeautify
+          xcrun altool --upload-app --type osx --file "$PKG" \
+            --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
 
-      - name: Export and upload to App Store Connect
-        env:
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
-          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-        run: |
-          sed "s/TEAM_ID_PLACEHOLDER/$APPLE_TEAM_ID/" scripts/ExportOptions-mac.plist > build/ExportOptions-mac.plist
-          xcodebuild -exportArchive \
-            -archivePath build/AccessicookMac.xcarchive \
-            -exportOptionsPlist build/ExportOptions-mac.plist \
-            -exportPath build/export-mac \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey_${ASC_KEY_ID}.p8" \
-            -authenticationKeyID "$ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
-
-      - name: Remove the key file
+      - name: Remove signing materials and the key file
         if: always()
-        run: rm -rf "$RUNNER_TEMP/asc"
+        run: rm -rf "$HOME/.appstoreconnect/private_keys" "$RUNNER_TEMP/mac_dist.p12" "$RUNNER_TEMP/mac_installer.p12" "$RUNNER_TEMP/accessicook.provisionprofile" "$RUNNER_TEMP/macsign-kc-pass" || true
 
       - name: Build an unsigned Debug app for screenshots
         run: |
