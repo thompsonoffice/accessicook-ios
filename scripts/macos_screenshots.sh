@@ -47,13 +47,14 @@ capture search 04-search
 capture favorites 05-favorites
 capture settings 06-settings
 
-# App Store Connect wants exactly 1280x800. A Retina capture is 2560x1600, so halve it.
+# App Store Connect wants exactly 1280x800. The runner's screen is shorter than that, so pad
+# the window capture downward (Pillow comes from a throwaway virtual environment).
+HERE="$(cd "$(dirname "$0")" && pwd)"
+VENV="$(mktemp -d)/venv"
+python3 -m venv "$VENV"
+"$VENV/bin/pip" install --quiet pillow
+"$VENV/bin/python" "$HERE/pad_mac_screenshot.py" "$OUT"/*.png
 for f in "$OUT"/*.png; do
-  w=$(sips -g pixelWidth "$f" | awk '/pixelWidth/ {print $2}')
-  h=$(sips -g pixelHeight "$f" | awk '/pixelHeight/ {print $2}')
-  if [ "$w" = "2560" ] && [ "$h" = "1600" ]; then
-    sips -z 800 1280 "$f" >/dev/null
-  fi
   sips -g pixelWidth -g pixelHeight "$f"
 done
 

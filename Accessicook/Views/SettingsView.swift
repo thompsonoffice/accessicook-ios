@@ -116,6 +116,7 @@ struct SettingsView: View {
         }
         .navigationTitle("Settings")
         .inlineTitle()
+        .macGroupedForm()
         .confirmationDialog("Remove all \(favorites.keys.count) favorites?",
                             isPresented: $confirmFavorites,
                             titleVisibility: .visible) {

@@ -11,7 +11,7 @@ import UniformTypeIdentifiers
 enum MacScreenshot {
     static func captureIfRequested() {
         guard let path = ScreenshotLaunch.outputPath else { return }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
             capture(to: path)
         }
     }

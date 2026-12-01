@@ -49,6 +49,16 @@ extension View {
         #endif
     }
 
+    /// Grouped form look on Mac, so Settings reads as sections. iPhone keeps its default.
+    @ViewBuilder
+    func macGroupedForm() -> some View {
+        #if os(macOS)
+        self.formStyle(.grouped)
+        #else
+        self
+        #endif
+    }
+
     /// Search field in the navigation bar on iPhone, in the window toolbar on Mac.
     @ViewBuilder
     func accessicookSearchable(text: Binding<String>) -> some View {
