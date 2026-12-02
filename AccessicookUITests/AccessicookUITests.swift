@@ -78,7 +78,10 @@ final class AccessicookUITests: XCTestCase {
                         return true
                     }
                     // Text that is partly off screen is not fully rendered, and the contrast check then fails on blank pixels.
-                    if let element = issue.element, description.localizedCaseInsensitiveContains("contrast") {
+                    // The same holds for the Dynamic Type check on a row half hidden under the tab bar.
+                    if let element = issue.element,
+                       description.localizedCaseInsensitiveContains("contrast")
+                        || description.localizedCaseInsensitiveContains("dynamic type") {
                         let frame = element.frame
                         // The tab bar and navigation bar sit inside the window. Text drawn under them fails the pixel check.
                         let clearOfBars = frame.minY >= window.minY + 100 && frame.maxY <= window.maxY - 90

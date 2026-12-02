@@ -153,6 +153,9 @@ struct TimerRunView: View {
                         .fixedSize(horizontal: false, vertical: true)
                         .accessibilityAddTraits(.isHeader)
                         .accessibilityIdentifier("timerStage")
+                    if run.phase == .waiting, !current.prompt.isEmpty {
+                        BodyText(current.prompt)
+                    }
                     TimelineView(.periodic(from: .now, by: 1)) { context in
                         let left = run.remaining(at: context.date)
                         VStack(alignment: .leading, spacing: 6) {
@@ -165,9 +168,6 @@ struct TimerRunView: View {
                                 .font(.title3)
                                 .fixedSize(horizontal: false, vertical: true)
                         }
-                    }
-                    if run.phase == .waiting, !current.prompt.isEmpty {
-                        BodyText(current.prompt)
                     }
                     if !current.note.isEmpty {
                         BodyText(current.note)
@@ -293,26 +293,25 @@ struct NewTimerView: View {
     var body: some View {
         Form {
             Section {
-                TextField("Name, for example Rice", text: $name)
+                FormHeading("New timer", font: .title2.weight(.bold))
+                FormHeading("Name", font: .title3.weight(.bold))
+                TextField("Name, for example Rice", text: $name, axis: .vertical)
+                    .font(.body)
                     .accessibilityIdentifier("timerName")
-            } header: {
-                SectionHeader("Name")
             }
             Section {
+                FormHeading("Length", font: .title3.weight(.bold))
                 Stepper("Hours: \(hours)", value: $hours, in: 0...12)
                     .accessibilityIdentifier("timerHours")
                 Stepper("Minutes: \(minutes)", value: $minutes, in: 0...59)
                     .accessibilityIdentifier("timerMinutes")
-            } header: {
-                SectionHeader("Length")
             }
             Section {
+                FormHeading("Preheat", font: .title3.weight(.bold))
                 Toggle("Preheat first", isOn: $preheat)
                 if preheat {
                     Stepper("Preheat minutes: \(preheatMinutes)", value: $preheatMinutes, in: 1...45)
                 }
-            } header: {
-                SectionHeader("Preheat")
             }
             Section {
                 Button {
@@ -328,7 +327,8 @@ struct NewTimerView: View {
             }
         }
         .macGroupedForm()
-        .navigationTitle("New Timer")
+        // An empty title, as on recipe pages: a short inline title can be clipped beside the back button.
+        .navigationTitle("")
         .inlineTitle()
     }
 }
@@ -357,5 +357,21 @@ struct RecipeTimersSection: View {
                 }
             }
         }
+    }
+}
+
+/// A heading row inside a form. Form section headers only partly follow Dynamic Type.
+struct FormHeading: View {
+    let title: String
+    let font: Font
+    init(_ title: String, font: Font) {
+        self.title = title
+        self.font = font
+    }
+    var body: some View {
+        Text(title)
+            .font(font)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityAddTraits(.isHeader)
     }
 }
