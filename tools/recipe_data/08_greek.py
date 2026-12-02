@@ -109,7 +109,7 @@ R("Toaster Oven Feta Saganaki Style", course="midnight-snacks", cuisine=C, metho
   look="White cheese with blistered red tomatoes.",
   tip="Stir it into hot pasta for a quick supper.", knife=False),
 R("Loukoumades Puffs in the Air Fryer", course="desserts", cuisine=C, method="Air Fryer", serves="About 20 puffs", total="About 40 minutes", diff="Beginner to intermediate", protein="sweet",
-  intro="Little dough puffs made from store-bought biscuit dough, air fried, and soaked in honey syrup with cinnamon. No deep frying.",
+  intro="Little dough puffs made from store-bought biscuit dough, air fried, and soaked in honey syrup with cinnamon. Made without a pot of hot oil.",
   ing=["1 (16-ounce) can refrigerated biscuit dough", "Cooking oil spray", "1/3 cup (one third of a cup) honey", "2 tablespoons water", "1/2 teaspoon (half a teaspoon) cinnamon", "2 tablespoons chopped walnuts"],
   steps=["Cut each biscuit into quarters with kitchen scissors and roll each piece into a ball.", "Preheat the air fryer to 350 degrees F for 5 minutes.", "Spray the balls and set them in the basket in one layer.", "Air fry 4 minutes.", "Shake and air fry 3 minutes more, until golden and cooked through.", "Warm the honey and water 30 seconds in the microwave. Toss the puffs in the syrup and sprinkle with cinnamon and walnuts."],
   pre=("Air Fryer", 350, 5), stages=[("Air fry", 4, "cook"), ("Shake, air fry again", 3, "stir")],

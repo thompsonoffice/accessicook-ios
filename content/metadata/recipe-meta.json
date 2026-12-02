@@ -2170,6 +2170,45 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/greek-breakfast-egg-scramble": {
+  "cuisine": "Greek",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the tomatoes",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Scramble the eggs",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "breakfast/greek-yogurt-with-honey-and-walnuts": {
+  "cuisine": "Greek",
+  "method": "No-Cook",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/grits": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2952,6 +2991,48 @@
   },
   "timingSource": "written"
  },
+ "desserts/galaktoboureko-custard-bars": {
+  "cuisine": "Greek",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Cook the custard",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 2400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the syrup",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool before cutting",
+     "seconds": 1800,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "desserts/kheer": {
   "cuisine": "Indian",
   "method": "Stovetop",
@@ -2970,6 +3051,36 @@
     {
      "label": "Add sugar and simmer",
      "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/loukoumades-puffs-in-the-air-fryer": {
+  "cuisine": "Greek",
+  "method": "Air Fryer",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 350,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 180,
      "kind": "stir",
      "note": ""
     }
@@ -3785,6 +3896,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/fasolada-white-bean-soup": {
+  "cuisine": "Greek",
+  "method": "Slow Cooker",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/fattet-hummus": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Toaster Oven",
@@ -3898,6 +4029,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/greek-lemon-rice-soup": {
+  "cuisine": "Greek",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer rice and chicken",
+     "seconds": 1080,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken with egg",
+     "seconds": 180,
+     "kind": "stir",
+     "note": "Do not boil."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/greek-salad": {
   "cuisine": "Greek",
   "method": "No-Cook",
@@ -3962,6 +4119,19 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/horiatiki-village-salad": {
+  "cuisine": "Greek",
+  "method": "No-Cook",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/hot-and-sour-soup": {
   "cuisine": "Chinese",
@@ -5851,6 +6021,30 @@
   },
   "timingSource": "derived from steps"
  },
+ "midnight-snacks/spanakopita-triangles": {
+  "cuisine": "Greek",
+  "method": "Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/thai-iced-tea": {
   "cuisine": "Thai",
   "method": "Stovetop",
@@ -5917,6 +6111,30 @@
     }
    ],
    "restSeconds": 60
+  },
+  "timingSource": "written"
+ },
+ "midnight-snacks/toaster-oven-feta-saganaki-style": {
+  "cuisine": "Greek",
+  "method": "Toaster Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -6792,6 +7010,66 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/greek-baked-gigantes-beans": {
+  "cuisine": "Greek",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 2400,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "misc/greek-lemon-potatoes": {
+  "cuisine": "Greek",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Roast",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, roast again",
+     "seconds": 1500,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "misc/green-beans-with-butter": {
   "cuisine": "American",
@@ -8977,6 +9255,42 @@
   },
   "timingSource": "written"
  },
+ "supper/chicken-souvlaki-in-the-air-fryer": {
+  "cuisine": "Greek",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Air fry",
+     "seconds": 420,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 360,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 180
+  },
+  "timingSource": "written"
+ },
  "supper/chicken-stir-fry": {
   "cuisine": "Chinese",
   "method": "Stovetop",
@@ -9355,6 +9669,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/greek-turkey-meatballs": {
+  "cuisine": "Greek",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1080,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 180
+  },
+  "timingSource": "written"
  },
  "supper/ground-turkey-skillet": {
   "cuisine": "American",
@@ -10074,6 +10412,48 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/pastitsio": {
+  "cuisine": "Greek",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Boil the pasta",
+     "seconds": 420,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Brown the beef",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Whisk the cream sauce",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 2700,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 900
+  },
+  "timingSource": "written"
  },
  "supper/penne-alla-vodka": {
   "cuisine": "Italian",
@@ -10989,6 +11369,52 @@
     {
      "label": "Stir in butter and cream",
      "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-greek-lamb-with-orzo": {
+  "cuisine": "Greek",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 23400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the orzo on HIGH",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-greek-lemon-chicken-and-potatoes": {
+  "cuisine": "Greek",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
      "kind": "cook",
      "note": ""
     }
