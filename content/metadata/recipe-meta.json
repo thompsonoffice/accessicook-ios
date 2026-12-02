@@ -1750,6 +1750,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/chilaquiles-rojos": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the eggs",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the salsa",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Toss the chips",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/cinnamon-toast": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2098,6 +2130,68 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/huevos-rancheros": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Warm the beans",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Warm the salsa",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the eggs, covered",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "breakfast/mexican-breakfast-casserole": {
+  "cuisine": "Mexican",
+  "method": "Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Cook the chorizo",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 2400,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "breakfast/oatmeal": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2286,6 +2380,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/toaster-oven-molletes": {
+  "cuisine": "Mexican",
+  "method": "Toaster Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Toast the rolls",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake with beans and cheese",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/tofu-scramble": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2358,6 +2482,30 @@
   },
   "timingSource": "written"
  },
+ "desserts/air-fryer-churro-bites": {
+  "cuisine": "Mexican",
+  "method": "Air Fryer",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
  "desserts/almond-biscotti": {
   "cuisine": "Italian",
   "method": "Oven",
@@ -2394,6 +2542,32 @@
      "seconds": 600,
      "kind": "flip",
      "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/arroz-con-leche": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the rice in water",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer in milk",
+     "seconds": 1800,
+     "kind": "stir",
+     "note": "Stir every few minutes and scrape the bottom."
     }
    ],
    "restSeconds": 0
@@ -2452,6 +2626,42 @@
   },
   "timingSource": "written"
  },
+ "desserts/tres-leches-cake": {
+  "cuisine": "Mexican",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1500,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool",
+     "seconds": 1800,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Soak and chill",
+     "seconds": 14400,
+     "kind": "chill",
+     "note": "Pour the milks over first."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/bbq-chicken-sandwich": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2477,6 +2687,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/black-bean-quesadillas-in-the-toaster-oven": {
+  "cuisine": "Mexican",
+  "method": "Toaster Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 425,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
  },
  "lunch/black-bean-soup": {
   "cuisine": "American",
@@ -3391,6 +3625,38 @@
   },
   "timingSource": "written"
  },
+ "lunch/sopa-de-fideo": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Toast the noodles",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the tomato",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/spinach-salad": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -3534,6 +3800,32 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/tortilla-soup-with-black-beans": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/tuna-melt": {
   "cuisine": "American",
@@ -3683,6 +3975,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/air-fryer-chicken-taquitos": {
+  "cuisine": "Mexican",
+  "method": "Air Fryer",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 420,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/ants-on-a-log": {
   "cuisine": "American",
@@ -4066,6 +4382,32 @@
    "restSeconds": 60
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/mexican-hot-chocolate": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Warm the milk",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Whisk in the chocolate",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/microwave-baked-potato": {
   "cuisine": "American",
@@ -4937,6 +5279,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/elote-corn-cups": {
+  "cuisine": "Mexican",
+  "method": "Microwave",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir, then microwave again",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 60
+  },
+  "timingSource": "written"
+ },
  "misc/french-fries": {
   "cuisine": "American",
   "method": "Oven",
@@ -5211,6 +5579,19 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/mango-avocado-salsa": {
+  "cuisine": "Mexican",
+  "method": "No-Cook",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/marinara-sauce": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -5257,6 +5638,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/mexican-rice": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Toast the rice",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer covered",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": "Do not lift the lid."
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
  "misc/oven-polenta-with-parmesan": {
   "cuisine": "Italian",
   "method": "Oven",
@@ -5284,6 +5691,26 @@
     }
    ],
    "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "misc/pico-de-gallo": {
+  "cuisine": "Mexican",
+  "method": "No-Cook",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Let the flavors blend",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -5730,6 +6157,52 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/slow-cooker-charro-beans": {
+  "cuisine": "Mexican",
+  "method": "Slow Cooker",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on HIGH",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Season and cook",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "misc/slow-cooker-mexican-street-corn-dip": {
+  "cuisine": "Mexican",
+  "method": "Slow Cooker",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 7200,
+     "kind": "cook",
+     "note": "Stir once halfway."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/spinach-artichoke-dip": {
   "cuisine": "American",
   "method": "Oven",
@@ -5903,6 +6376,60 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/air-fryer-fish-tacos": {
+  "cuisine": "Mexican",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry the fish",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/air-fryer-jalape-o-chicken-flautas": {
+  "cuisine": "Mexican",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 240,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
   },
   "timingSource": "written"
  },
@@ -6443,6 +6970,44 @@
   },
   "timingSource": "written"
  },
+ "supper/carne-asada-skillet-strips": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1200,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Heat the skillet",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Sear, first side",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, sear second side",
+     "seconds": 240,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
  "supper/chicken-cacciatore": {
   "cuisine": "Italian",
   "method": "Slow Cooker",
@@ -6460,6 +7025,36 @@
     }
    ],
    "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
+ "supper/chicken-enchiladas-verdes": {
+  "cuisine": "Mexican",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake covered",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake uncovered",
+     "seconds": 600,
+     "kind": "cook",
+     "note": "Remove the foil first."
+    }
+   ],
+   "restSeconds": 300
   },
   "timingSource": "written"
  },
@@ -6596,6 +7191,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/chiles-rellenos-casserole": {
+  "cuisine": "Mexican",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 2400,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
  },
  "supper/chili": {
   "cuisine": "American",
@@ -7295,6 +7914,50 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/pork-chile-verde": {
+  "cuisine": "Mexican",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Brown the pork, first batch",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Brown the pork, second batch",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Soften the onion",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer covered",
+     "seconds": 5400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer uncovered",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/pork-chops": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -7817,6 +8480,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/slow-cooker-barbacoa-beef": {
+  "cuisine": "Mexican",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Soak the shredded beef",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-bolognese": {
   "cuisine": "Italian",
   "method": "Slow Cooker",
@@ -7840,6 +8529,78 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-chicken-burrito-bowls": {
+  "cuisine": "Mexican",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add rice, cook on HIGH",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-chicken-tinga": {
+  "cuisine": "Mexican",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Soak the shredded chicken",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-pozole-rojo": {
+  "cuisine": "Mexican",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
   },
   "timingSource": "written"
  },

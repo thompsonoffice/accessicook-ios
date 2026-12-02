@@ -169,7 +169,8 @@ def mention_forms(seconds):
         m = seconds // 60
         forms.add(f"{m} minute")
         if m % 60 == 30 and m > 60:
-            forms.add(f"{m / 60:g} hours")
+            forms.add(f"{m // 60} 1/2 hour")
+            forms.add(f"{m // 60} and a half hour")
     else:
         forms.add(f"{seconds} second")
     return forms
