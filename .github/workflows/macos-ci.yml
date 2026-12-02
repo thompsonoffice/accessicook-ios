@@ -34,8 +34,9 @@ jobs:
 
       - name: Check bundled JSON matches the book
         run: |
-          python3 tools/export_cookbook.py
-          git diff --exit-code -- Accessicook/Resources/accessicook-data.json
+          python3 tools/build_recipes.py
+          git diff --exit-code -- Accessicook/Resources/accessicook-data.json content/
+          test -z "$(git status --porcelain -- content/ Accessicook/Resources/)"
 
       - name: Generate the Xcode project
         run: |

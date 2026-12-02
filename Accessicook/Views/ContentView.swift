@@ -10,9 +10,11 @@ struct ContentView: View {
     }
 }
 
-/// Four tabs, each with a text label, so VoiceOver can land on them directly.
+/// Five tabs, each with a text label, so VoiceOver can land on them directly.
+/// The Timers tab shows how many timers are going.
 struct PhoneContentView: View {
     @SceneStorage("Accessicook.selectedTab") private var tabName: String = AppTab.browse.rawValue
+    @EnvironmentObject private var timers: KitchenTimerCenter
 
     private var tab: Binding<String> { $tabName }
 
@@ -26,6 +28,11 @@ struct PhoneContentView: View {
                 .tabItem { Label("Search", systemImage: "magnifyingglass") }
                 .tag(AppTab.search.rawValue)
                 .accessibilityIdentifier("tabSearch")
+            TimersView()
+                .tabItem { Label("Timers", systemImage: "timer") }
+                .badge(timers.activeCount)
+                .tag(AppTab.timers.rawValue)
+                .accessibilityIdentifier("tabTimers")
             FavoritesView()
                 .tabItem { Label("Favorites", systemImage: "star") }
                 .tag(AppTab.favorites.rawValue)

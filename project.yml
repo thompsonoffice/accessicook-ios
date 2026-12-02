@@ -24,6 +24,9 @@ targets:
       base:
         PRODUCT_NAME: Accessicook
         PRODUCT_BUNDLE_IDENTIFIER: com.thompsonoffice.accessicook
+        # iPhone 1.1 adds the world recipes, appliance and cuisine browsing, and staged timers.
+        # The Mac target stays at 1.0 while its first build is in review.
+        MARKETING_VERSION: "1.1"
         TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Accessicook

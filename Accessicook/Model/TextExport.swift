@@ -7,6 +7,13 @@ enum TextExporter {
             lines.append(subtitle)
         }
         lines.append(categoryName)
+        if let cuisine = entry.cuisine, let method = entry.method {
+            lines.append("Cuisine: \(cuisine). Cooking method: \(method).")
+        }
+        let stages = TimerPlan.stages(for: entry)
+        if !stages.isEmpty {
+            lines.append("Timers: " + stages.map { $0.spokenTitle }.joined(separator: "; ") + ".")
+        }
         lines.append("")
         for section in entry.sections {
             lines.append(section.title.uppercased())

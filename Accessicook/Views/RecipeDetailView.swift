@@ -4,6 +4,7 @@ struct RecipeDetailView: View {
     let entry: Entry
     @EnvironmentObject private var store: CookbookStore
     @EnvironmentObject private var recents: RecentsStore
+    @State private var startedRun: UUID?
 
     private var methods: [CookMethod] { CookPlan.methods(for: entry) }
 
@@ -51,6 +52,9 @@ struct RecipeDetailView: View {
                 }
 
                 ForEach(entry.sections) { section in
+                    if section.isSteps, section.id == firstStepsID, !entry.isLesson, entry.timing != nil {
+                        RecipeTimersSection(entry: entry) { startTimers() }
+                    }
                     DetailSection(section.title) {
                         BlockStack(blocks: section.blocks, stepPrefix: section.isSteps)
                     }
@@ -65,11 +69,24 @@ struct RecipeDetailView: View {
         .navigationTitle("")
         .inlineTitle()
         .onAppear { recents.record(SavedKey.recipe(entry.id)) }
+        .navigationDestination(item: $startedRun) { id in
+            TimerRunView(runID: id)
+        }
+    }
+
+    private var firstStepsID: String? { entry.sections.first(where: \.isSteps)?.id }
+
+    private func startTimers() {
+        if let id = KitchenTimerCenter.shared.start(entry: entry) {
+            startedRun = id
+        }
     }
 
     private func summary(categoryName: String) -> String {
         if entry.isLesson { return "\(categoryName) lesson" }
         var parts = [categoryName]
+        if let cuisine = entry.cuisine { parts.append(cuisine) }
+        if let method = entry.method { parts.append(store.methodName(method)) }
         if let difficulty = shortFact(entry.difficulty) { parts.append(difficulty) }
         if let time = shortFact(entry.totalTime) { parts.append(time) }
         return parts.joined(separator: ". ")

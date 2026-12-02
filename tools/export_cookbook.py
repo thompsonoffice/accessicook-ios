@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Turn content/Accessicook plain-text recipes into Accessicook/Resources/accessicook-data.json.
 
-The app ships that JSON. It does not invent recipes: every entry is one source file,
-and the script checks the book's published counts (13 lessons and 327 recipes).
+The app ships that JSON. It does not invent recipes: every entry is one source file. The book's original
+13 lessons and 327 recipes must all be present; version 1.1 adds the pages written by
+tools/build_recipes.py, and every recipe must have metadata in content/metadata/recipe-meta.json.
 
 Usage: python3 tools/export_cookbook.py
 """
@@ -28,9 +29,15 @@ CATEGORIES = [
     ("05-Midnight-Snacks", "midnight-snacks", "Midnight Snacks", "recipe", "Midnight snacks."),
     ("06-Misc", "misc", "Misc", "recipe",
      "Sides, sauces, appetizers, drinks, and staples."),
+    ("07-Desserts", "desserts", "Desserts", "recipe",
+     "Desserts from around the world. Cookies, cakes, and pies are also in Baked Goods."),
 ]
 
-EXPECTED_COUNTS = {
+META = ROOT / "content" / "metadata" / "recipe-meta.json"
+
+# The book's original pages. Version 1.1 adds recipes written by tools/build_recipes.py,
+# so each folder must hold at least these.
+ORIGINAL_COUNTS = {
     "kitchen-basics": 13,
     "breakfast": 40,
     "lunch": 55,
@@ -38,11 +45,26 @@ EXPECTED_COUNTS = {
     "baked-goods": 58,
     "midnight-snacks": 36,
     "misc": 65,
+    "desserts": 0,
+}
+
+METHOD_ORDER = ["Air Fryer", "Toaster Oven", "Oven", "Slow Cooker", "Stovetop", "Microwave",
+                "No-Cook", "Blender", "Waffle Iron"]
+METHOD_SUMMARY = {
+    "Air Fryer": "Crisp food with hot moving air, and little or no oil.",
+    "Toaster Oven": "Small batches and quick bakes on the counter.",
+    "Oven": "Baking, roasting, and casseroles in the full-size oven.",
+    "Slow Cooker": "Crockpot and slow cooker meals that cook for hours on LOW or HIGH.",
+    "Stovetop": "Skillets, saucepans, and pots on a burner.",
+    "Microwave": "Quick cooking and mug recipes in the microwave.",
+    "No-Cook": "No heat at all: salads, dips, chilled desserts, and drinks.",
+    "Blender": "Smoothies, shakes, and blended dips.",
+    "Waffle Iron": "Recipes cooked in a waffle iron.",
 }
 
 # Sentences from content/accessicook-description.txt. Not new claims.
 HONEST_NOTES = [
-    "This is everyday American home cooking.",
+    "The original book is everyday American home cooking. Version 1.1 adds recipes from Italian, Mexican, Arabic and Middle Eastern, Indian, Chinese, Japanese, Thai, Greek, French, Korean, Caribbean, and other kitchens, written as home-style versions rather than restaurant or regional originals.",
     "Deep frying is left out on purpose for safety.",
     "A few breads start from store-bought dough.",
     "The recipes have not been individually kitchen-tested and the files have not been formally screen-reader tested.",
@@ -221,8 +243,8 @@ def main():
         if not directory.is_dir():
             sys.exit(f"missing category folder {directory}")
         files = sorted(path for path in directory.glob("*.txt") if path.name not in SKIP)
-        if len(files) != EXPECTED_COUNTS[category_id]:
-            sys.exit(f"{folder} has {len(files)} files, expected {EXPECTED_COUNTS[category_id]}")
+        if len(files) < ORIGINAL_COUNTS[category_id]:
+            sys.exit(f"{folder} has {len(files)} files, expected at least {ORIGINAL_COUNTS[category_id]}")
         categories.append({
             "id": category_id,
             "name": name,
@@ -239,14 +261,37 @@ def main():
 
     recipes = [entry for entry in entries if entry["kind"] == "recipe"]
     lessons = [entry for entry in entries if entry["kind"] == "lesson"]
-    if len(recipes) != 327 or len(lessons) != 13:
-        sys.exit(f"expected 327 recipes and 13 lessons, got {len(recipes)} and {len(lessons)}")
+    if len(recipes) < 327 or len(lessons) != 13:
+        sys.exit(f"expected at least 327 recipes and 13 lessons, got {len(recipes)} and {len(lessons)}")
+
+    meta = json.loads(META.read_text(encoding="utf-8"))
+    course_ids = {category["id"] for category in categories if category["kind"] == "recipe"}
+    for entry in recipes:
+        info = meta.get(entry["id"])
+        if info is None:
+            sys.exit(f"{entry['id']} has no metadata; run tools/build_recipes.py")
+        if info["method"] not in METHOD_ORDER:
+            sys.exit(f"{entry['id']} has an unknown method {info['method']}")
+        if not set(info["courses"]) <= course_ids or info["courses"][0] != entry["categoryID"]:
+            sys.exit(f"{entry['id']} has bad courses {info['courses']}")
+        entry["cuisine"] = info["cuisine"]
+        entry["method"] = info["method"]
+        entry["courses"] = info["courses"]
+        entry["timing"] = info["timing"]
+        entry["timingSource"] = info["timingSource"]
+    extra = set(meta) - {entry["id"] for entry in recipes}
+    if extra:
+        sys.exit(f"metadata for recipes that do not exist: {sorted(extra)[:5]}")
+    methods = [{"name": name, "summary": METHOD_SUMMARY[name], "sortIndex": index}
+               for index, name in enumerate(METHOD_ORDER)
+               if any(entry["method"] == name for entry in recipes)]
 
     book = {
         "version": 1,
         "title": "Accessicook",
         "honestNotes": HONEST_NOTES,
         "categories": categories,
+        "methods": methods,
         "entries": entries,
     }
     DEST.parent.mkdir(parents=True, exist_ok=True)
