@@ -2864,6 +2864,32 @@
   },
   "timingSource": "written"
  },
+ "desserts/coconut-pandan-pudding": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Whisk until thick",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Chill to set",
+     "seconds": 7200,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "desserts/date-and-walnut-bars": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Oven",
@@ -3003,6 +3029,50 @@
      "label": "Freeze until solid",
      "seconds": 18000,
      "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/mango-sticky-rice": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soak the rice",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Simmer the rice",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Rest covered",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Soak in coconut sauce",
+     "seconds": 900,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Thicken the topping",
+     "seconds": 120,
+     "kind": "stir",
      "note": ""
     }
    ],
@@ -4497,6 +4567,46 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/thai-larb-lettuce-cups": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the pork",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/thai-peanut-noodles": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the noodles",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/three-bean-salad": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -4538,6 +4648,64 @@
     }
    ],
    "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
+ "lunch/tom-kha-gai": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Infuse the broth",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the chicken",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/tom-yum-shrimp-soup": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Infuse the broth",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the vegetables",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the shrimp",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -5683,6 +5851,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "midnight-snacks/thai-iced-tea": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Steep the tea",
+     "seconds": 300,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Cool before chilling",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/toast-with-peanut-butter-and-banana": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -6624,6 +6818,26 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/green-papaya-style-slaw": {
+  "cuisine": "Thai",
+  "method": "No-Cook",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Let it marinate",
+     "seconds": 300,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "misc/guacamole": {
   "cuisine": "Mexican",
@@ -7706,6 +7920,42 @@
   },
   "timingSource": "written"
  },
+ "supper/air-fryer-chicken-satay": {
+  "cuisine": "Thai",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 390,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/air-fryer-fish-tacos": {
   "cuisine": "Mexican",
   "method": "Air Fryer",
@@ -8041,6 +8291,32 @@
    "restSeconds": 600
   },
   "timingSource": "derived from steps"
+ },
+ "supper/basil-chicken-stir-fry": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the chicken",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add sauces",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/bbq-chicken": {
   "cuisine": "American",
@@ -9606,6 +9882,50 @@
   },
   "timingSource": "written"
  },
+ "supper/pad-thai-with-shrimp": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soak the noodles",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Cook the shrimp",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Scramble the eggs",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Toss the noodles",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add shrimp and sprouts",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/palak-paneer": {
   "cuisine": "Indian",
   "method": "Stovetop",
@@ -10723,6 +11043,26 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-massaman-beef-curry": {
+  "cuisine": "Thai",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-mongolian-beef": {
   "cuisine": "Chinese",
   "method": "Slow Cooker",
@@ -10766,6 +11106,32 @@
     }
    ],
    "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-thai-red-curry-chicken": {
+  "cuisine": "Thai",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add pepper",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -11013,6 +11379,118 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/thai-fried-rice-with-pineapple": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Scramble the eggs",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook pineapple and peas",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Fry the rice",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Toss together",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/thai-green-curry-with-chicken": {
+  "cuisine": "Thai",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Fry the curry paste",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Coat the chicken",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add zucchini",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/toaster-oven-thai-lemongrass-pork-chops": {
+  "cuisine": "Thai",
+  "method": "Toaster Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 480
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Bake",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, bake again",
+     "seconds": 420,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 180
+  },
+  "timingSource": "written"
  },
  "supper/tofu-stir-fry": {
   "cuisine": "Chinese",
