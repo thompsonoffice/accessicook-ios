@@ -1,16 +1,22 @@
-# PREPARED BUT DISABLED. Archives, signs and uploads Accessicook to App Store Connect (TestFlight).
+# Archives, signs (cloud-managed signing through the API key) and uploads the iPhone app to
+# App Store Connect for TestFlight. It never submits anything for App Review.
 #
-# It cannot run until ALL of these are true (see docs/APP-STORE-SETUP.md):
+# It needs ALL of these (see docs/APP-STORE-SETUP.md):
 #   1. The Apple Developer Program membership is active (no longer "pending").
 #   2. An app record for bundle ID com.thompsonoffice.accessicook exists in App Store Connect.
 #   3. Repository secrets exist: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (the .p8 file's text),
 #      APPLE_TEAM_ID.
 #   4. Repository variable ENABLE_TESTFLIGHT_UPLOAD is set to true.
-# Until then the job is skipped even if someone starts the workflow by hand.
-name: TestFlight upload (disabled)
+# Without the variable the job is skipped even if someone starts the workflow by hand.
+name: TestFlight upload (iOS)
 
 on:
   workflow_dispatch:
+    inputs:
+      build_number:
+        description: "Build number (CFBundleVersion). Must be higher than every earlier upload of this version."
+        required: true
+        default: "2"
 
 jobs:
   upload:
@@ -58,7 +64,7 @@ jobs:
             -destination "generic/platform=iOS" \
             -archivePath build/Accessicook.xcarchive \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic \
-            CURRENT_PROJECT_VERSION="1" \
+            CURRENT_PROJECT_VERSION="${{ inputs.build_number }}" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey_${ASC_KEY_ID}.p8" \
             -authenticationKeyID "$ASC_KEY_ID" \
