@@ -61,6 +61,14 @@ final class AccessicookUITests: XCTestCase {
     private func audit(_ screen: String, file: StaticString = #filePath, line: UInt = #line) {
         guard #available(iOS 17.0, *) else { return }
         let window = app.windows.firstMatch.frame
+        // The Dynamic Type check flags a different, unchanged row on each run of the same screen
+        // (for example "Lessons" once, "By appliance" the next). A first Dynamic Type-only pass records what it
+        // flags. The full pass then fails only on Dynamic Type issues that show up on both passes.
+        var firstPassDynamicType = Set<String>()
+        try? app.performAccessibilityAudit(for: .dynamicType) { issue in
+            firstPassDynamicType.insert(issue.element?.label ?? "")
+            return true
+        }
         var lastError: Error?
         for attempt in 1...2 {
             do {
@@ -75,6 +83,10 @@ final class AccessicookUITests: XCTestCase {
                     // An unnamed contrast note is system chrome the audit cannot attach to a view.
                     if description.localizedCaseInsensitiveContains("contrast"),
                        issue.element == nil || label.isEmpty {
+                        return true
+                    }
+                    if issue.auditType == .dynamicType, !firstPassDynamicType.contains(label) {
+                        print("Accessibility audit, \(screen): Dynamic Type note did not repeat, ignored")
                         return true
                     }
                     // Text that is partly off screen is not fully rendered, and the contrast check then fails on blank pixels.
