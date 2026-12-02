@@ -136,6 +136,8 @@ struct BodyText: View {
             .foregroundStyle(Color.accLabel)
             .frame(maxWidth: .infinity, alignment: .leading)
             .fixedSize(horizontal: false, vertical: true)
+            // Opaque fill so the contrast audit samples this text against the app background, not a transparent hole.
+            .background(Color.accBackground)
     }
 }
 

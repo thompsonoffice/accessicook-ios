@@ -161,12 +161,22 @@ struct TimerRunView: View {
                         VStack(alignment: .leading, spacing: 6) {
                             Text(StepTimerParser.clock(left))
                                 .font(.system(.largeTitle, design: .rounded).monospacedDigit().weight(.bold))
-                                .accessibilityLabel(clockLabel(run, left: left))
+                                .foregroundStyle(Color.accLabel)
+                                .fixedSize(horizontal: false, vertical: true)
+                                // VoiceOver uses the wrapping sentence below, which matches what the audit reads.
+                                .accessibilityHidden(true)
+                            Text(clockLabel(run, left: left))
+                                .font(.title3.weight(.semibold))
+                                .foregroundStyle(Color.accLabel)
+                                .fixedSize(horizontal: false, vertical: true)
+                                .background(Color.accBackground)
                                 .accessibilityAddTraits(.updatesFrequently)
                                 .accessibilityIdentifier("timerClock")
                             Text(phaseText(run))
                                 .font(.title3)
+                                .foregroundStyle(Color.accLabel)
                                 .fixedSize(horizontal: false, vertical: true)
+                                .background(Color.accBackground)
                         }
                     }
                     if !current.note.isEmpty {
