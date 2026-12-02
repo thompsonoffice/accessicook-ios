@@ -2387,6 +2387,32 @@
   },
   "timingSource": "written"
  },
+ "breakfast/korean-steamed-egg": {
+  "cuisine": "Korean",
+  "method": "Microwave",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir, microwave again",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 60
+  },
+  "timingSource": "written"
+ },
  "breakfast/manakish-zaatar-flatbread": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Oven",
@@ -3264,6 +3290,38 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/korean-sweet-pancakes-with-brown-sugar": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook seam side",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip and press, cook",
+     "seconds": 180,
+     "kind": "flip",
+     "note": ""
+    },
+    {
+     "label": "Flip again, cook",
+     "seconds": 120,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
   },
   "timingSource": "written"
  },
@@ -4498,6 +4556,44 @@
     {
      "label": "Wilt the greens",
      "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/kimchi-jjigae-stew": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Brown the pork",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the kimchi",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add tofu",
+     "seconds": 300,
      "kind": "cook",
      "note": ""
     }
@@ -5869,6 +5965,62 @@
   },
   "timingSource": "derived from steps"
  },
+ "midnight-snacks/korean-air-fryer-chicken-wings": {
+  "cuisine": "Korean",
+  "method": "Air Fryer",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 720,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "midnight-snacks/korean-scallion-pancake": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook first side",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, cook second side",
+     "seconds": 240,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/leftover-fried-rice": {
   "cuisine": "Chinese",
   "method": "Stovetop",
@@ -6562,6 +6714,38 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/tteokbokki": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soak the rice cakes",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add green onions",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/yogurt-with-granola": {
   "cuisine": "American",
@@ -7621,6 +7805,46 @@
     }
    ],
    "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "misc/korean-cucumber-salad": {
+  "cuisine": "Korean",
+  "method": "No-Cook",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Salt the cucumbers",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "misc/korean-sesame-spinach": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Blanch the spinach",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -9004,6 +9228,44 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/beef-bulgogi": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Heat the pan",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Sear first batch",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Sear second batch",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/beef-burritos": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -9110,6 +9372,44 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/bibimbap-bowls": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Brown the beef",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook carrot and zucchini",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Wilt the spinach",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Fry the eggs",
+     "seconds": 240,
+     "kind": "flip",
+     "note": "Flip once."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/black-bean-tacos": {
   "cuisine": "Mexican",
@@ -10223,6 +10523,76 @@
      "label": "Thicken with roux",
      "seconds": 300,
      "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/japchae-glass-noodles": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Boil the noodles",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the vegetables",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add spinach",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Toss with noodles",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/kimchi-fried-rice": {
+  "cuisine": "Korean",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the kimchi",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Fry the rice",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Fry the eggs",
+     "seconds": 240,
+     "kind": "flip",
      "note": ""
     }
    ],
@@ -11863,6 +12233,26 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-gochujang-pork": {
+  "cuisine": "Korean",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-greek-lamb-with-orzo": {
   "cuisine": "Greek",
   "method": "Slow Cooker",
@@ -11927,6 +12317,26 @@
     {
      "label": "Thicken with roux on HIGH",
      "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-korean-short-ribs": {
+  "cuisine": "Korean",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
      "kind": "cook",
      "note": ""
     }
