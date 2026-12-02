@@ -14,7 +14,7 @@ Branch was `accessicook-600-recipes-timers` (PR #4). Squash-merged to `main` as 
 - [x] Created Accessicook internal TestFlight group "Internal" (984ba8e8-16c7-4c7d-95af-8765e48c880c), added only the iOS 1.1 build 2, added Hunter as a tester, and set What to Test notes. Internal state is IN_BETA_TESTING.
 
 ## Remaining / constraints
-- [ ] Do NOT submit iOS 1.1 for App Review until Hunter says so.
+- [x] Submitted iOS 1.1 (build 2) for App Review at 4:39 PM CST on Dec 2, 2026. Review submission aad9d6a2-8ad0-45da-99ab-75b157d62208 is WAITING_FOR_REVIEW. Version a0abef4b-bbd4-4c9f-b713-37e2c53dc735.
 - [ ] Do NOT touch the Mac target version or the pending Mac 1.0 (2) review (still IN_REVIEW).
 
 ## Log
@@ -25,3 +25,4 @@ Branch was `accessicook-600-recipes-timers` (PR #4). Squash-merged to `main` as 
 - 2026-12-02 4:29 PM CST: Upload succeeded (run 46984662574). SDK warning only: built with the iOS 26.2 SDK; starting April 2027 apps must use the iOS 27 SDK. Not a failure.
 - 2026-12-02 4:31 PM CST: iOS 1.1 build 2 appeared in App Store Connect and is VALID (id c272ff95-1f71-45e8-9db0-952d2f3ceab0).
 - 2026-12-02 4:32 PM CST: Created internal group, added the iPhone build, added Hunter, set What to Test. Did not submit for App Review. Mac 1.0 remains IN_REVIEW.
+- 2026-12-02 4:39 PM CST: Created iOS 1.1 App Store version, attached build 2, updated What's New, description, keywords, promotional text, and review notes, and submitted for review (WAITING_FOR_REVIEW). Mac 1.0 remains IN_REVIEW. Release type remains AFTER_APPROVAL. Price untouched.
