@@ -2226,6 +2226,38 @@
   },
   "timingSource": "written"
  },
+ "breakfast/masala-omelette": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Heat the pan",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the bottom",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, cook through",
+     "seconds": 60,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/mexican-breakfast-casserole": {
   "cuisine": "Mexican",
   "method": "Oven",
@@ -2253,6 +2285,38 @@
     }
    ],
    "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
+ "breakfast/microwave-upma": {
+  "cuisine": "Indian",
+  "method": "Microwave",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Toast the semolina",
+     "seconds": 120,
+     "kind": "cook",
+     "note": "Stir halfway."
+    },
+    {
+     "label": "Cook the onion",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Microwave the upma",
+     "seconds": 180,
+     "kind": "stir",
+     "note": "Stir once halfway."
+    }
+   ],
+   "restSeconds": 120
   },
   "timingSource": "written"
  },
@@ -2746,6 +2810,58 @@
   },
   "timingSource": "written"
  },
+ "desserts/gajar-halwa": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the carrots in milk",
+     "seconds": 1800,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook with sugar and butter",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/kheer": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer, stirring often",
+     "seconds": 2100,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add sugar and simmer",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "desserts/mahalabia-milk-pudding": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Stovetop",
@@ -2770,6 +2886,32 @@
     {
      "label": "Chill",
      "seconds": 10800,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/mango-kulfi-pops": {
+  "cuisine": "Indian",
+  "method": "No-Cook",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Freeze before adding sticks",
+     "seconds": 3600,
+     "kind": "chill",
+     "note": ""
+    },
+    {
+     "label": "Freeze until solid",
+     "seconds": 18000,
      "kind": "chill",
      "note": ""
     }
@@ -4384,6 +4526,42 @@
   },
   "timingSource": "written"
  },
+ "midnight-snacks/air-fryer-samosa-hand-pies": {
+  "cuisine": "Indian",
+  "method": "Air Fryer",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Boil the potatoes",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool the filling",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Air fry",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/ants-on-a-log": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -4766,6 +4944,51 @@
    "restSeconds": 60
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/mango-lassi": {
+  "cuisine": "Indian",
+  "method": "Blender",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "midnight-snacks/masala-chai": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the spices",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Steep the tea",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Heat with milk",
+     "seconds": 180,
+     "kind": "cook",
+     "note": "Watch so it does not boil over."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/mexican-hot-chocolate": {
   "cuisine": "Mexican",
@@ -5151,6 +5374,30 @@
   },
   "timingSource": "written"
  },
+ "midnight-snacks/toaster-oven-garlic-naan-pizzas": {
+  "cuisine": "Indian",
+  "method": "Toaster Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 420,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/toaster-oven-pizza-bagels": {
   "cuisine": "Italian",
   "method": "Toaster Oven",
@@ -5254,6 +5501,38 @@
      "label": "Shake, air fry again",
      "seconds": 420,
      "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "misc/aloo-gobi": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook covered",
+     "seconds": 900,
+     "kind": "stir",
+     "note": "Stir every 5 minutes."
+    },
+    {
+     "label": "Brown uncovered",
+     "seconds": 300,
+     "kind": "cook",
      "note": ""
     }
    ],
@@ -5710,6 +5989,19 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/cucumber-raita": {
+  "cuisine": "Indian",
+  "method": "No-Cook",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/deviled-eggs": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -5983,6 +6275,32 @@
    "restSeconds": 300
   },
   "timingSource": "derived from steps"
+ },
+ "misc/jeera-rice": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soak the rice",
+     "seconds": 900,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Simmer covered",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
  },
  "misc/lebanese-garlic-potatoes": {
   "cuisine": "Arabic and Middle Eastern",
@@ -7431,6 +7749,44 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/butter-chicken": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the chicken, covered",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer with cream",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/cacio-e-pepe": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -7594,6 +7950,38 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/chicken-korma": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Coat the chicken",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer covered",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/chicken-parmesan": {
   "cuisine": "Italian",
@@ -7831,6 +8219,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/coconut-shrimp-curry": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the shrimp",
+     "seconds": 240,
+     "kind": "cook",
+     "note": "Turn once."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/corned-beef-and-cabbage": {
   "cuisine": "Irish",
   "method": "Stovetop",
@@ -7912,6 +8332,44 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/egg-curry": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Boil the eggs",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Brown the onion",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer with the eggs",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/eggplant-parmesan": {
   "cuisine": "Italian",
@@ -8409,6 +8867,44 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/palak-paneer": {
+  "cuisine": "Indian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the spinach",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool before blending",
+     "seconds": 300,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Warm the paneer",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/pan-cooked-chicken-thighs": {
   "cuisine": "American",
@@ -9171,6 +9667,26 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-beef-curry": {
+  "cuisine": "Indian",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-bolognese": {
   "cuisine": "Italian",
   "method": "Slow Cooker",
@@ -9191,6 +9707,26 @@
      "seconds": 28800,
      "kind": "cook",
      "note": "HIGH takes about 4 hours."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-chana-masala": {
+  "cuisine": "Indian",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": ""
     }
    ],
    "restSeconds": 0
@@ -9249,6 +9785,32 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-chicken-tikka-masala": {
+  "cuisine": "Indian",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add cream, cook on HIGH",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-chicken-tinga": {
   "cuisine": "Mexican",
   "method": "Slow Cooker",
@@ -9293,6 +9855,32 @@
     {
      "label": "Wilt the spinach",
      "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-dal-makhani": {
+  "cuisine": "Indian",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on HIGH",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir in butter and cream",
+     "seconds": 900,
      "kind": "cook",
      "note": ""
     }
@@ -9468,6 +10056,42 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/tandoori-chicken-drumsticks-in-the-air-fryer": {
+  "cuisine": "Indian",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 3600,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Air fry",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 720,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/teriyaki-chicken": {
   "cuisine": "Japanese",
   "method": "Stovetop",
@@ -9539,6 +10163,42 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/vegetable-biryani": {
+  "cuisine": "Indian",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Brown the onions",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the vegetables",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake covered",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
  },
  "supper/vegetable-enchiladas": {
   "cuisine": "Mexican",
