@@ -1941,6 +1941,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/foul-mudammas": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/french-toast": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2066,6 +2086,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/ful-and-egg-pita-pockets": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Microwave",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave the beans",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/granola": {
   "cuisine": "American",
   "method": "Oven",
@@ -2159,6 +2199,30 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "breakfast/manakish-zaatar-flatbread": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 450,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
   },
   "timingSource": "written"
  },
@@ -2353,6 +2417,42 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "breakfast/shakshuka-with-feta-and-herbs": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Soften the vegetables",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake the eggs",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "breakfast/smoked-salmon-bagel": {
   "cuisine": "American",
@@ -2574,6 +2674,110 @@
   },
   "timingSource": "written"
  },
+ "desserts/basbousa": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Simmer the syrup",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 2100,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Soak",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "Pour the syrup over first."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/date-and-walnut-bars": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Cook the dates",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool",
+     "seconds": 3600,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/mahalabia-milk-pudding": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Warm the milk",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Thicken, whisking",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Chill",
+     "seconds": 10800,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "desserts/panna-cotta-with-berries": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -2600,6 +2804,26 @@
      "seconds": 14400,
      "kind": "chill",
      "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/rice-pudding-with-rose-water": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Slow Cooker",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 10800,
+     "kind": "cook",
+     "note": "Stir once each hour."
     }
    ],
    "restSeconds": 0
@@ -2656,6 +2880,42 @@
      "seconds": 14400,
      "kind": "chill",
      "note": "Pour the milks over first."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/air-fryer-falafel": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Air Fryer",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Chill the mixture",
+     "seconds": 900,
+     "kind": "chill",
+     "note": ""
+    },
+    {
+     "label": "Air fry, first side",
+     "seconds": 420,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry second side",
+     "seconds": 360,
+     "kind": "flip",
+     "note": ""
     }
    ],
    "restSeconds": 0
@@ -3131,6 +3391,60 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/fattet-hummus": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Toaster Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Toast the pita",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Warm the chickpeas",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/fattoush": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Toaster Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Toast the pita",
+     "seconds": 480,
+     "kind": "cook",
+     "note": "Shake the tray once."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/fish-sandwich": {
   "cuisine": "American",
   "method": "Oven",
@@ -3351,6 +3665,32 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/lentil-soup-with-cumin-and-lemon": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften vegetables",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 1500,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/minestrone": {
   "cuisine": "Italian",
@@ -3716,6 +4056,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/tabbouleh": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "No-Cook",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soak the bulgur",
+     "seconds": 1200,
+     "kind": "soak",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/taco-salad": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -3774,6 +4134,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/toaster-oven-halloumi-and-tomatoes": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Toaster Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 425,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
  },
  "lunch/tomato-soup": {
   "cuisine": "American",
@@ -4847,6 +5231,36 @@
   },
   "timingSource": "written"
  },
+ "misc/air-fryer-spiced-cauliflower": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Air Fryer",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/applesauce": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -4866,6 +5280,36 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/baba-ghanoush": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Roast",
+     "seconds": 2700,
+     "kind": "cook",
+     "note": "Turn once halfway."
+    },
+    {
+     "label": "Cool",
+     "seconds": 900,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "misc/baked-beans": {
   "cuisine": "American",
@@ -5540,6 +5984,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/lebanese-garlic-potatoes": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Roast",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir, roast again",
+     "seconds": 900,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/lemonade": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -5661,6 +6135,19 @@
     }
    ],
    "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "misc/muhammara": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "No-Cook",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -6433,6 +6920,36 @@
   },
   "timingSource": "written"
  },
+ "supper/air-fryer-lamb-kofta-patties": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry, first side",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, air fry second side",
+     "seconds": 240,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
  "supper/baby-back-ribs": {
   "cuisine": "American",
   "method": "Oven",
@@ -7146,6 +7663,72 @@
   },
   "timingSource": "written"
  },
+ "supper/chicken-shawarma-sheet-pan": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Roast",
+     "seconds": 1500,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "supper/chicken-shish-tawook-in-the-air-fryer": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/chicken-stir-fry": {
   "cuisine": "Chinese",
   "method": "Stovetop",
@@ -7511,6 +8094,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/hummus-with-spiced-lamb": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Brown the lamb",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Toast the pine nuts",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/italian-sausage-and-white-beans": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -7534,6 +8149,30 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/kofta-kebabs": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
   },
   "timingSource": "written"
  },
@@ -7718,6 +8357,32 @@
    "restSeconds": 600
   },
   "timingSource": "derived from steps"
+ },
+ "supper/mujadara": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the lentils",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the rice and lentils",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": "Brown the onions in a skillet while you wait."
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
  },
  "supper/mushroom-risotto": {
   "cuisine": "Italian",
@@ -8532,6 +9197,32 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-chicken-and-rice-kabsa": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add rice, cook on HIGH",
+     "seconds": 2700,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-chicken-burrito-bowls": {
   "cuisine": "Mexican",
   "method": "Slow Cooker",
@@ -8581,6 +9272,52 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-chickpea-and-spinach-stew": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Wilt the spinach",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-lamb-tagine": {
+  "cuisine": "Arabic and Middle Eastern",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 25200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
   },
   "timingSource": "written"
  },
