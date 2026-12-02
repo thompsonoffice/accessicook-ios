@@ -10,7 +10,11 @@ struct AccessicookApp: App {
     @StateObject private var favorites: FavoritesStore
     @StateObject private var recents: RecentsStore
     @StateObject private var navigation: AppNavigation
+    @StateObject private var timers: KitchenTimerCenter
+    @Environment(\.scenePhase) private var scenePhase
     private let defaults: UserDefaults
+    /// Kept for the life of the app, because the notification center holds its delegate weakly.
+    private static let notifications = TimerNotifications()
     private let loaded: Result<CookbookStore, Error>
 
     init() {
@@ -29,6 +33,21 @@ struct AccessicookApp: App {
         _favorites = StateObject(wrappedValue: favoritesStore)
         _recents = StateObject(wrappedValue: recentsStore)
         _navigation = StateObject(wrappedValue: AppNavigation(tab: ScreenshotLaunch.tab))
+        let center = KitchenTimerCenter(defaults: defaults)
+        center.announce = { message in
+            Task { @MainActor in AccessibilityNotification.Announcement(message).post() }
+        }
+        center.onStageFinished = {
+            Task { @MainActor in Haptics.success() }
+        }
+        // UI tests and screenshots never ask for notification permission.
+        let quiet = ProcessInfo.processInfo.arguments.contains("-AccessicookUITesting") || ScreenshotLaunch.scene != nil
+        if !quiet {
+            AccessicookApp.notifications.install(center: center)
+            center.alerting = AccessicookApp.notifications
+        }
+        KitchenTimerCenter.shared = center
+        _timers = StateObject(wrappedValue: center)
         loaded = Result { try CookbookStore.loadBundled() }
     }
 
@@ -75,7 +94,11 @@ struct AccessicookApp: App {
                     .environmentObject(favorites)
                     .environmentObject(recents)
                     .environmentObject(navigation)
+                    .environmentObject(timers)
                     .defaultAppStorage(defaults)
+                    .onChange(of: scenePhase) { _, phase in
+                        if phase == .active { timers.tick() }
+                    }
                     #if os(macOS)
                     .onAppear { MacScreenshot.captureIfRequested() }
                     #endif

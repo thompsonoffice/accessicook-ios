@@ -5,7 +5,43 @@ struct CookbookData: Codable, Hashable {
     var title: String
     var honestNotes: [String]
     var categories: [CookbookCategory]
+    /// Cooking methods (appliances) in browse order. Added in 1.1.
+    var methods: [CookingMethodInfo]?
     var entries: [Entry]
+}
+
+/// An appliance or way of cooking, such as Air Fryer or Slow Cooker.
+struct CookingMethodInfo: Codable, Hashable, Identifiable {
+    var name: String
+    var summary: String
+    var sortIndex: Int
+    var id: String { name }
+
+    /// Shown in lists. Slow Cooker also says Crockpot, so either word finds it.
+    var displayName: String { name == "Slow Cooker" ? "Crockpot and Slow Cooker" : name }
+}
+
+/// Structured timers for one recipe: an optional preheat, then timed stages, then an optional rest.
+struct RecipeTiming: Codable, Hashable {
+    var preheat: PreheatInfo?
+    var stages: [TimingStage]
+    var restSeconds: Int
+
+    var isEmpty: Bool { preheat == nil && stages.isEmpty && restSeconds <= 0 }
+}
+
+struct PreheatInfo: Codable, Hashable {
+    var appliance: String
+    var temperatureF: Int
+    var seconds: Int
+}
+
+struct TimingStage: Codable, Hashable {
+    var label: String
+    var seconds: Int
+    /// cook, flip, stir, rest, chill, soak, or rise.
+    var kind: String
+    var note: String
 }
 
 struct CookbookCategory: Codable, Identifiable, Hashable {
@@ -30,8 +66,17 @@ struct Entry: Codable, Identifiable, Hashable {
     var totalTime: String?
     var difficulty: String?
     var sections: [RecipeSection]
+    /// Added in 1.1. Lessons have none of these.
+    var cuisine: String?
+    var method: String?
+    var courses: [String]?
+    var timing: RecipeTiming?
+    /// "written" for 1.1 recipes, or "derived from steps" for the book's original recipes.
+    var timingSource: String?
 
     var isLesson: Bool { kind == "lesson" }
+    var courseIDs: [String] { courses ?? [categoryID] }
+    var hasTimers: Bool { !(timing?.isEmpty ?? true) }
     var noun: String { isLesson ? "lesson" : "recipe" }
 }
 
@@ -66,8 +111,27 @@ struct CookStep: Identifiable, Hashable {
     var timer: StepTimerCue?
 }
 
+enum BrowseAxis: String, Hashable, CaseIterable {
+    case method, cuisine, course
+
+    var title: String {
+        switch self {
+        case .method: return "By appliance"
+        case .cuisine: return "By cuisine"
+        case .course: return "By course"
+        }
+    }
+}
+
 enum Route: Hashable {
     case category(String)
+    case axis(BrowseAxis)
+    case method(String)
+    case cuisine(String)
+    case course(String)
+    case timers
+    case timerRun(UUID)
+    case newTimer
     case entry(String)
     case cook(String)
     case recents

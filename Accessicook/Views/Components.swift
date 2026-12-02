@@ -36,6 +36,27 @@ struct RouteView: View {
             } else {
                 MissingEntryView()
             }
+        case .axis(let axis):
+            BrowseAxisView(axis: axis)
+        case .method(let name):
+            RecipeListView(title: store.methodName(name),
+                           summary: store.method(named: name)?.summary,
+                           entries: store.recipes(method: name),
+                           grouping: .course,
+                           filterName: store.methodName(name))
+        case .cuisine(let name):
+            RecipeListView(title: name, summary: nil, entries: store.recipes(cuisine: name),
+                           grouping: .method, filterName: name)
+        case .course(let id):
+            RecipeListView(title: store.categoryName(id), summary: store.category(id)?.summary,
+                           entries: store.recipes(course: id), grouping: .method,
+                           filterName: store.categoryName(id))
+        case .timers:
+            TimersView()
+        case .timerRun(let id):
+            TimerRunView(runID: id)
+        case .newTimer:
+            NewTimerView()
         case .recents:
             RecentsView()
         case .settings:
@@ -213,7 +234,11 @@ struct EntryRow: View {
         }
         let time = firstLine(entry.totalTime) ?? "Time not listed"
         let difficulty = firstLine(entry.difficulty) ?? "Difficulty not listed"
-        return "\(category), \(difficulty), \(time)"
+        var parts = [category]
+        if let cuisine = entry.cuisine { parts.append(cuisine) }
+        if let method = entry.method { parts.append(store.methodName(method)) }
+        parts += [difficulty, time]
+        return parts.joined(separator: ", ")
     }
 
     private func firstLine(_ text: String?) -> String? {

@@ -27,7 +27,7 @@ final class AccessicookUITests: XCTestCase {
         let element = row(startingWith: prefix)
         _ = element.waitForExistence(timeout: 5)
         var swipes = 0
-        while !(element.exists && element.isHittable) && swipes < 8 {
+        while !(element.exists && element.isHittable) && swipes < 16 {
             app.swipeUp()
             swipes += 1
         }
@@ -41,6 +41,7 @@ final class AccessicookUITests: XCTestCase {
 
     private func openOmelette() {
         tab("Browse")
+        tapRow("By course")
         tapRow("Breakfast")
         tapRow("Omelette")
         XCTAssertTrue(app.staticTexts["Ingredients"].waitForExistence(timeout: 10))
@@ -103,8 +104,8 @@ final class AccessicookUITests: XCTestCase {
         }
     }
 
-    func testFourTabsAreLabeled() {
-        for name in ["Browse", "Search", "Favorites", "More"] {
+    func testFiveTabsAreLabeled() {
+        for name in ["Browse", "Search", "Timers", "Favorites", "More"] {
             XCTAssertTrue(app.tabBars.buttons[name].waitForExistence(timeout: 15), name)
         }
     }
@@ -127,6 +128,7 @@ final class AccessicookUITests: XCTestCase {
 
     func testRecentlyViewedOnBrowse() {
         openOmelette()
+        goBack()
         goBack()
         goBack()
         XCTAssertTrue(app.staticTexts["Recently Viewed"].waitForExistence(timeout: 10))
@@ -182,10 +184,17 @@ final class AccessicookUITests: XCTestCase {
 
     func testAccessibilityAuditMainScreens() {
         tab("Browse")
-        XCTAssertTrue(app.staticTexts["Categories"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.staticTexts["Lessons"].waitForExistence(timeout: 10))
         audit("Browse")
+        tapRow("By appliance"); audit("By appliance")
+        tapRow("Air Fryer"); audit("Air Fryer recipes")
+        goBack()
+        goBack()
+        tapRow("By cuisine"); audit("By cuisine")
+        goBack()
         tapRow("Kitchen Basics"); audit("Kitchen Basics")
         goBack()
+        tab("Timers"); audit("Timers")
         tab("Search"); audit("Search")
         tab("Favorites"); audit("Favorites")
         tab("More"); audit("More")
@@ -194,6 +203,64 @@ final class AccessicookUITests: XCTestCase {
         tapRow("About Accessicook"); audit("About")
         goBack()
         tapRow("Privacy Policy"); audit("Privacy Policy")
+    }
+
+    func testBrowseByApplianceAndCuisine() {
+        tab("Browse")
+        tapRow("By appliance")
+        for name in ["Air Fryer", "Toaster Oven", "Oven", "Crockpot and Slow Cooker", "Stovetop", "Microwave", "No-Cook"] {
+            XCTAssertTrue(row(startingWith: name).waitForExistence(timeout: 5), name)
+        }
+        tapRow("Crockpot and Slow Cooker")
+        XCTAssertTrue(app.staticTexts["listCount"].waitForExistence(timeout: 10))
+        goBack()
+        goBack()
+        tapRow("By cuisine")
+        tapRow("Italian")
+        XCTAssertTrue(app.staticTexts["listCount"].waitForExistence(timeout: 10))
+    }
+
+    func testRecipeStartTimersRunsStagesInOrder() {
+        tab("Search")
+        let field = app.searchFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 10))
+        field.tap()
+        field.typeText("Baked Chicken Breasts")
+        XCTAssertTrue(app.staticTexts["resultCount"].waitForExistence(timeout: 10))
+        tapRow("Baked Chicken Breasts")
+        let startTimers = app.buttons["startTimers"]
+        XCTAssertTrue(startTimers.waitForExistence(timeout: 10))
+        var swipes = 0
+        while !startTimers.isHittable && swipes < 10 {
+            app.swipeUp()
+            swipes += 1
+        }
+        startTimers.tap()
+        let stage = app.staticTexts["timerStage"]
+        XCTAssertTrue(stage.waitForExistence(timeout: 10))
+        XCTAssertTrue(stage.label.contains("Stage 1 of"), stage.label)
+        XCTAssertTrue(stage.label.contains("Preheat the oven to 400 degrees F"), stage.label)
+        XCTAssertTrue(app.staticTexts["timerClock"].exists)
+        app.buttons["skipStage"].tap()
+        let next = app.buttons["startNextStage"]
+        XCTAssertTrue(next.waitForExistence(timeout: 5))
+        XCTAssertTrue(stage.label.contains("Stage 2 of"), stage.label)
+        audit("Timer waiting")
+        next.tap()
+        XCTAssertTrue(app.buttons["pauseTimer"].waitForExistence(timeout: 5))
+        audit("Timer running")
+        tab("Timers")
+        XCTAssertTrue(app.buttons["timerRow"].firstMatch.waitForExistence(timeout: 10))
+    }
+
+    func testCustomTimer() {
+        tab("Timers")
+        tapRow("New timer")
+        let start = app.buttons["startCustomTimer"]
+        XCTAssertTrue(start.waitForExistence(timeout: 10))
+        audit("New timer")
+        start.tap()
+        XCTAssertTrue(app.buttons["timerRow"].firstMatch.waitForExistence(timeout: 10))
     }
 
     func testAccessibilityAuditRecipeAndCooking() {

@@ -50,6 +50,43 @@ final class CookbookStore {
     }
 
     var recipeCount: Int { entries.filter { !$0.isLesson }.count }
+
+    // MARK: Browse by appliance, cuisine, and course (1.1)
+
+    var recipes: [Entry] { entries.filter { !$0.isLesson } }
+
+    var methods: [CookingMethodInfo] {
+        (data.methods ?? []).sorted { $0.sortIndex < $1.sortIndex }
+    }
+
+    func method(named name: String) -> CookingMethodInfo? { methods.first { $0.name == name } }
+
+    /// Cuisines that have recipes, alphabetical.
+    var cuisines: [String] {
+        Array(Set(recipes.compactMap(\.cuisine))).sorted(by: CookbookStore.nameOrder)
+    }
+
+    /// Recipe categories, used as courses. Desserts also gathers sweet baked goods and snacks.
+    var courses: [CookbookCategory] { categories.filter { !$0.isLesson } }
+
+    func recipes(method: String) -> [Entry] {
+        CookbookStore.alphabetical(recipes.filter { $0.method == method })
+    }
+
+    func recipes(cuisine: String) -> [Entry] {
+        CookbookStore.alphabetical(recipes.filter { $0.cuisine == cuisine })
+    }
+
+    func recipes(course: String) -> [Entry] {
+        CookbookStore.alphabetical(recipes.filter { $0.courseIDs.contains(course) })
+    }
+
+    static func alphabetical(_ list: [Entry]) -> [Entry] {
+        list.sorted { nameOrder($0.title, $1.title) }
+    }
+
+    /// Spoken and shown name for a method value.
+    func methodName(_ name: String) -> String { method(named: name)?.displayName ?? name }
     var lessonCount: Int { entries.filter(\.isLesson).count }
 
     /// The first Kitchen Basics lesson, used as the "start here" row.
@@ -82,9 +119,13 @@ final class CookbookStore {
     }
 
     /// Full-text search. Title matches rank first. An empty query returns the category, or nothing.
-    func search(_ query: String, categoryID: String? = nil) -> [Entry] {
+    func search(_ query: String, categoryID: String? = nil, method: String? = nil, cuisine: String? = nil) -> [Entry] {
         let words = CookbookStore.terms(query)
-        let pool = entries.filter { categoryID == nil || $0.categoryID == categoryID }
+        let pool = entries.filter {
+            (categoryID == nil || $0.categoryID == categoryID || ($0.courses ?? []).contains(categoryID ?? ""))
+                && (method == nil || $0.method == method)
+                && (cuisine == nil || $0.cuisine == cuisine)
+        }
         let ordered = pool.sorted { lhs, rhs in
             if lhs.categoryID == rhs.categoryID {
                 if lhs.sortIndex != rhs.sortIndex { return lhs.sortIndex < rhs.sortIndex }
@@ -94,7 +135,7 @@ final class CookbookStore {
             let right = category(rhs.categoryID)?.sortIndex ?? 0
             return left < right
         }
-        guard !words.isEmpty else { return categoryID == nil ? [] : ordered }
+        guard !words.isEmpty else { return categoryID == nil && method == nil && cuisine == nil ? [] : ordered }
         let hits = ordered.filter { entry in
             guard let haystack = searchIndex[entry.id] else { return false }
             return words.allSatisfy { haystack.contains($0) }
@@ -116,7 +157,8 @@ final class CookbookStore {
 
     static func blob(_ entry: Entry, categoryName: String) -> String {
         var parts = [entry.title, entry.subtitle ?? "", categoryName, entry.servings ?? "",
-                     entry.totalTime ?? "", entry.difficulty ?? ""]
+                     entry.totalTime ?? "", entry.difficulty ?? "", entry.cuisine ?? "", entry.method ?? ""]
+        if entry.method == "Slow Cooker" { parts.append("Crockpot") }
         for section in entry.sections {
             parts.append(section.title)
             parts.append(contentsOf: section.blocks.map(\.text))

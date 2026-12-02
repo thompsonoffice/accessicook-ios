@@ -30,19 +30,33 @@ struct BrowseView: View {
                     }
                 }
                 Section {
-                    ForEach(store.categories) { category in
-                        let list = store.entries(in: category.id)
+                    NavigationLink(value: Route.axis(.method)) {
+                        LabeledCountRow(title: "By appliance", count: store.methods.count,
+                                        noun: "appliance", plural: "appliances")
+                    }
+                    .accessibilityIdentifier("browseByAppliance")
+                    NavigationLink(value: Route.axis(.cuisine)) {
+                        LabeledCountRow(title: "By cuisine", count: store.cuisines.count,
+                                        noun: "cuisine", plural: "cuisines")
+                    }
+                    .accessibilityIdentifier("browseByCuisine")
+                    NavigationLink(value: Route.axis(.course)) {
+                        LabeledCountRow(title: "By course", count: store.courses.count,
+                                        noun: "course", plural: "courses")
+                    }
+                    .accessibilityIdentifier("browseByCourse")
+                } header: {
+                    SectionHeader("Browse \(store.recipeCount) recipes")
+                }
+                Section {
+                    ForEach(store.categories.filter(\.isLesson)) { category in
                         NavigationLink(value: Route.category(category.id)) {
-                            LabeledCountRow(
-                                title: category.name,
-                                count: list.count,
-                                noun: category.isLesson ? "lesson" : "recipe",
-                                plural: category.isLesson ? "lessons" : "recipes"
-                            )
+                            LabeledCountRow(title: category.name, count: store.entries(in: category.id).count,
+                                            noun: "lesson", plural: "lessons")
                         }
                     }
                 } header: {
-                    SectionHeader("Categories")
+                    SectionHeader("Lessons")
                 }
             }
             .navigationTitle("Accessicook")
@@ -75,6 +89,120 @@ struct CategoryView: View {
         .navigationTitle(category.name)
         .inlineTitle()
         .tint(Color.accLabel)
+    }
+}
+
+/// The list of appliances, cuisines, or courses, each with its recipe count.
+struct BrowseAxisView: View {
+    let axis: BrowseAxis
+    @EnvironmentObject private var store: CookbookStore
+
+    var body: some View {
+        List {
+            Section {
+                switch axis {
+                case .method:
+                    ForEach(store.methods) { method in
+                        NavigationLink(value: Route.method(method.name)) {
+                            LabeledCountRow(title: method.displayName, count: store.recipes(method: method.name).count,
+                                            noun: "recipe", plural: "recipes")
+                        }
+                    }
+                case .cuisine:
+                    ForEach(store.cuisines, id: \.self) { cuisine in
+                        NavigationLink(value: Route.cuisine(cuisine)) {
+                            LabeledCountRow(title: cuisine, count: store.recipes(cuisine: cuisine).count,
+                                            noun: "recipe", plural: "recipes")
+                        }
+                    }
+                case .course:
+                    ForEach(store.courses) { course in
+                        NavigationLink(value: Route.course(course.id)) {
+                            LabeledCountRow(title: course.name, count: store.recipes(course: course.id).count,
+                                            noun: "recipe", plural: "recipes")
+                        }
+                    }
+                }
+            } header: {
+                SectionHeader(axis.title)
+            }
+        }
+        .navigationTitle(axis.title)
+        .inlineTitle()
+        .tint(Color.accLabel)
+    }
+}
+
+/// Recipes for one appliance, cuisine, or course, grouped under headings so the VoiceOver
+/// headings rotor can jump between groups. A filter field narrows the list.
+struct RecipeGroup {
+    let name: String
+    let entries: [Entry]
+}
+
+struct RecipeListView: View {
+    enum Grouping { case course, method }
+
+    let title: String
+    let summary: String?
+    let entries: [Entry]
+    let grouping: Grouping
+    let filterName: String
+    @EnvironmentObject private var store: CookbookStore
+    @State private var filter = ""
+
+    var body: some View {
+        let shown = filtered
+        let groups = grouped(shown)
+        List {
+            Section {
+                if let summary {
+                    Text(summary)
+                        .font(.body)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Text(shown.count == 1 ? "1 recipe" : "\(shown.count) recipes")
+                    .font(.body)
+                    .accessibilityIdentifier("listCount")
+            }
+            ForEach(groups, id: \.name) { group in
+                Section {
+                    ForEach(group.entries) { entry in
+                        EntryRow(entry: entry)
+                    }
+                } header: {
+                    SectionHeader("\(group.name), \(group.entries.count)")
+                }
+            }
+        }
+        .accessicookSearchable(text: $filter)
+        .navigationTitle(title)
+        .inlineTitle()
+        .tint(Color.accLabel)
+    }
+
+    private var filtered: [Entry] {
+        let words = CookbookStore.terms(filter)
+        guard !words.isEmpty else { return entries }
+        let ids = Set(store.search(filter).map(\.id))
+        return entries.filter { ids.contains($0.id) }
+    }
+
+    private func grouped(_ list: [Entry]) -> [RecipeGroup] {
+        var result: [RecipeGroup] = []
+        switch grouping {
+        case .course:
+            for course in store.courses {
+                let items = list.filter { $0.categoryID == course.id }
+                if !items.isEmpty { result.append(RecipeGroup(name: course.name, entries: items)) }
+            }
+        case .method:
+            for method in store.methods {
+                let items = list.filter { $0.method == method.name }
+                if !items.isEmpty { result.append(RecipeGroup(name: method.displayName, entries: items)) }
+            }
+        }
+        return result
     }
 }
 

@@ -37,6 +37,7 @@ struct MacContentView: View {
             switch navigation.tab {
             case .browse: BrowseView()
             case .search: SearchView()
+            case .timers: TimersView()
             case .favorites: FavoritesView()
             case .more: MoreView()
             }

@@ -107,12 +107,13 @@ enum Haptics {
 
 /// The four places the app is organized around. iPhone shows them as tabs, Mac as a sidebar.
 enum AppTab: String, Hashable, CaseIterable {
-    case browse, search, favorites, more
+    case browse, search, timers, favorites, more
 
     var title: String {
         switch self {
         case .browse: return "Browse"
         case .search: return "Search"
+        case .timers: return "Timers"
         case .favorites: return "Favorites"
         case .more: return "More"
         }
@@ -122,6 +123,7 @@ enum AppTab: String, Hashable, CaseIterable {
         switch self {
         case .browse: return "books.vertical"
         case .search: return "magnifyingglass"
+        case .timers: return "timer"
         case .favorites: return "star"
         case .more: return "ellipsis.circle"
         }
@@ -131,8 +133,9 @@ enum AppTab: String, Hashable, CaseIterable {
         switch self {
         case .browse: return "1"
         case .search: return "2"
-        case .favorites: return "3"
-        case .more: return "4"
+        case .timers: return "3"
+        case .favorites: return "4"
+        case .more: return "5"
         }
     }
 }

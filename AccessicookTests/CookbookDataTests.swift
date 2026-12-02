@@ -14,19 +14,60 @@ final class CookbookDataTests: XCTestCase {
     func testBundledCountsMatchTheBook() {
         XCTAssertEqual(store.data.title, "Accessicook")
         XCTAssertEqual(store.data.version, 1)
+        XCTAssertEqual(store.recipeCount, CookbookDataTests.expectedRecipes)
         XCTAssertEqual(store.lessonCount, 13)
-        XCTAssertEqual(store.recipeCount, 327)
-        XCTAssertEqual(store.entries.count, 340)
         XCTAssertEqual(store.categories.map(\.name), [
-            "Kitchen Basics", "Breakfast", "Lunch", "Supper", "Baked Goods", "Midnight Snacks", "Misc"
+            "Kitchen Basics", "Breakfast", "Lunch", "Supper", "Baked Goods", "Midnight Snacks", "Misc", "Desserts"
         ])
-        XCTAssertEqual(store.entries(in: "breakfast").count, 40)
-        XCTAssertEqual(store.entries(in: "lunch").count, 55)
-        XCTAssertEqual(store.entries(in: "supper").count, 73)
-        XCTAssertEqual(store.entries(in: "baked-goods").count, 58)
-        XCTAssertEqual(store.entries(in: "midnight-snacks").count, 36)
-        XCTAssertEqual(store.entries(in: "misc").count, 65)
+        // The book's original pages are all still there.
+        for (id, original) in ["breakfast": 40, "lunch": 55, "supper": 73, "baked-goods": 58,
+                               "midnight-snacks": 36, "misc": 65] {
+            XCTAssertGreaterThanOrEqual(store.entries(in: id).count, original, id)
+        }
         XCTAssertEqual(store.entries(in: "kitchen-basics").count, 13)
+    }
+
+    static let expectedRecipes = 600
+
+    func testEveryRecipeHasCuisineMethodCourseAndTimers() {
+        let methodNames = Set(store.methods.map(\.name))
+        for name in ["Air Fryer", "Toaster Oven", "Oven", "Slow Cooker", "Stovetop", "Microwave", "No-Cook"] {
+            XCTAssertTrue(methodNames.contains(name), name)
+            XCTAssertFalse(store.recipes(method: name).isEmpty, name)
+        }
+        for recipe in store.recipes {
+            XCTAssertNotNil(recipe.cuisine, recipe.id)
+            XCTAssertTrue(methodNames.contains(recipe.method ?? ""), recipe.id)
+            XCTAssertEqual(recipe.courseIDs.first, recipe.categoryID, recipe.id)
+            let timing = try? XCTUnwrap(recipe.timing, recipe.id)
+            if let preheat = timing?.preheat {
+                XCTAssertTrue((200...500).contains(preheat.temperatureF), recipe.id)
+                XCTAssertGreaterThan(preheat.seconds, 0, recipe.id)
+            }
+            for stage in timing?.stages ?? [] {
+                XCTAssertGreaterThan(stage.seconds, 0, recipe.id)
+                XCTAssertFalse(stage.label.isEmpty, recipe.id)
+            }
+        }
+        for lesson in store.entries where lesson.isLesson {
+            XCTAssertNil(lesson.timing, lesson.id)
+        }
+    }
+
+    func testBrowseByCuisineAndCourse() {
+        for cuisine in ["Italian", "Mexican", "Arabic and Middle Eastern", "Indian", "Chinese", "Japanese",
+                        "Thai", "Greek", "French", "Korean", "Caribbean"] {
+            XCTAssertGreaterThanOrEqual(store.recipes(cuisine: cuisine).count, 10, cuisine)
+        }
+        XCTAssertGreaterThanOrEqual(store.recipes(course: "desserts").count, 40)
+        XCTAssertTrue(store.recipes(course: "desserts").contains { $0.id == "baked-goods/brownies" })
+        XCTAssertGreaterThanOrEqual(store.recipes(method: "Slow Cooker").count, 30)
+        XCTAssertEqual(store.methodName("Slow Cooker"), "Crockpot and Slow Cooker")
+        XCTAssertFalse(store.search("crockpot").isEmpty)
+        XCTAssertTrue(store.search("crockpot").contains { $0.method == "Slow Cooker" })
+        XCTAssertTrue(store.search("", method: "Air Fryer").allSatisfy { $0.method == "Air Fryer" })
+        XCTAssertTrue(store.search("chicken", cuisine: "Indian").allSatisfy { $0.cuisine == "Indian" })
+        XCTAssertEqual(store.lessonCount, 13)
     }
 
     func testIDsAreUniqueAndResolve() {
@@ -109,7 +150,7 @@ final class CookbookDataTests: XCTestCase {
 
     func testSearchCategoryFilter() {
         let breakfast = store.search("", categoryID: "breakfast")
-        XCTAssertEqual(breakfast.count, 40)
+        XCTAssertEqual(breakfast.count, store.entries(in: "breakfast").count)
         XCTAssertTrue(breakfast.allSatisfy { $0.categoryID == "breakfast" })
         let filtered = store.search("egg", categoryID: "breakfast")
         XCTAssertFalse(filtered.isEmpty)
