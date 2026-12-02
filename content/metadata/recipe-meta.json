@@ -2779,6 +2779,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/spanish-tortilla": {
+  "cuisine": "Spanish",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the potatoes",
+     "seconds": 1200,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Set the bottom",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, finish",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/toaster-oven-molletes": {
   "cuisine": "Mexican",
   "method": "Toaster Oven",
@@ -3033,6 +3065,66 @@
   },
   "timingSource": "written"
  },
+ "desserts/basque-burnt-cheesecake": {
+  "cuisine": "Spanish",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 3300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool",
+     "seconds": 3600,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Chill",
+     "seconds": 14400,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/chin-chin-crunchy-bites": {
+  "cuisine": "West African",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1200,
+     "kind": "stir",
+     "note": "Stir halfway."
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "desserts/chocolate-mousse": {
   "cuisine": "French",
   "method": "Microwave",
@@ -3062,6 +3154,32 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/churros-con-chocolate-dipping-cups": {
+  "cuisine": "Spanish",
+  "method": "Microwave",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add chocolate, microwave again",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 60
   },
   "timingSource": "written"
  },
@@ -3665,6 +3783,42 @@
   },
   "timingSource": "written"
  },
+ "desserts/vietnamese-coconut-flan": {
+  "cuisine": "Vietnamese",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 325,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Make the caramel",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake in water bath",
+     "seconds": 2700,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Chill",
+     "seconds": 14400,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/air-fryer-falafel": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Air Fryer",
@@ -3694,6 +3848,30 @@
      "label": "Turn, air fry second side",
      "seconds": 360,
      "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/banh-mi-pork-meatball-sandwiches": {
+  "cuisine": "Vietnamese",
+  "method": "Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake the meatballs",
+     "seconds": 960,
+     "kind": "cook",
      "note": ""
     }
    ],
@@ -4385,6 +4563,19 @@
   },
   "timingSource": "written"
  },
+ "lunch/fresh-spring-rolls-with-peanut-sauce": {
+  "cuisine": "Vietnamese",
+  "method": "No-Cook",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/fruit-salad": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -4410,6 +4601,26 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/gazpacho": {
+  "cuisine": "Spanish",
+  "method": "Blender",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Chill",
+     "seconds": 3600,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/greek-lemon-rice-soup": {
   "cuisine": "Greek",
@@ -4987,6 +5198,32 @@
   },
   "timingSource": "written"
  },
+ "lunch/slow-cooker-chicken-pho": {
+  "cuisine": "Vietnamese",
+  "method": "Slow Cooker",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Soak the noodles",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/slow-cooker-french-onion-soup": {
   "cuisine": "French",
   "method": "Slow Cooker",
@@ -5095,6 +5332,44 @@
     {
      "label": "Simmer",
      "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/spanish-garlic-soup": {
+  "cuisine": "Spanish",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Toast the garlic",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Toast the bread",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Set the egg",
+     "seconds": 120,
      "kind": "cook",
      "note": ""
     }
@@ -5599,6 +5874,19 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/vietnamese-chicken-salad": {
+  "cuisine": "Vietnamese",
+  "method": "No-Cook",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/waldorf-salad": {
   "cuisine": "American",
@@ -6492,6 +6780,42 @@
   },
   "timingSource": "derived from steps"
  },
+ "midnight-snacks/patatas-bravas-in-the-air-fryer": {
+  "cuisine": "Spanish",
+  "method": "Air Fryer",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Warm the sauce",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/peanut-butter-and-jelly-sandwich": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -6901,6 +7225,19 @@
      "note": ""
     }
    ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "midnight-snacks/vietnamese-iced-coffee": {
+  "cuisine": "Vietnamese",
+  "method": "No-Cook",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
    "restSeconds": 0
   },
   "timingSource": "written"
@@ -8013,6 +8350,48 @@
     }
    ],
    "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "misc/jollof-rice": {
+  "cuisine": "West African",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Fry the tomato paste",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake covered",
+     "seconds": 2100,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
   },
   "timingSource": "written"
  },
@@ -9931,6 +10310,42 @@
   },
   "timingSource": "written"
  },
+ "supper/chicken-and-chorizo-paella": {
+  "cuisine": "Spanish",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Brown the meat",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the vegetables",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 1500,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "supper/chicken-cacciatore": {
   "cuisine": "Italian",
   "method": "Slow Cooker",
@@ -10631,6 +11046,64 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/garlic-shrimp-gambas-al-ajillo": {
+  "cuisine": "Spanish",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Warm the garlic",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the shrimp",
+     "seconds": 240,
+     "kind": "cook",
+     "note": "Turn once."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/ghanaian-red-red-bean-stew": {
+  "cuisine": "West African",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Fry the paste",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/greek-turkey-meatballs": {
   "cuisine": "Greek",
@@ -12944,6 +13417,42 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/suya-spiced-beef-skewers": {
+  "cuisine": "West African",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Air fry",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 240,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 180
+  },
+  "timingSource": "written"
+ },
  "supper/sweet-and-sour-chicken-in-the-air-fryer": {
   "cuisine": "Chinese",
   "method": "Air Fryer",
@@ -13396,6 +13905,100 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/vietnamese-caramel-pork": {
+  "cuisine": "Vietnamese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Make the caramel",
+     "seconds": 240,
+     "kind": "cook",
+     "note": "Do not stir."
+    },
+    {
+     "label": "Coat the pork",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer covered",
+     "seconds": 2100,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Reduce the sauce",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/vietnamese-lemongrass-chicken": {
+  "cuisine": "Vietnamese",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 1800,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Air fry",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 480,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 180
+  },
+  "timingSource": "written"
+ },
+ "supper/west-african-peanut-stew": {
+  "cuisine": "West African",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/yaki-udon": {
   "cuisine": "Japanese",
