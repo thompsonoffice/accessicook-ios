@@ -1782,6 +1782,26 @@
   },
   "timingSource": "written"
  },
+ "breakfast/chinese-steamed-egg-custard": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Steam gently",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/cinnamon-toast": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -1807,6 +1827,26 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "breakfast/congee-with-chicken": {
+  "cuisine": "Chinese",
+  "method": "Slow Cooker",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "breakfast/corned-beef-hash": {
   "cuisine": "American",
@@ -2712,6 +2752,30 @@
   },
   "timingSource": "written"
  },
+ "desserts/almond-cookies": {
+  "cuisine": "Chinese",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 840,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "desserts/arroz-con-leche": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -3442,6 +3506,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/chinese-sesame-noodles": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Boil the noodles",
+     "seconds": 540,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/club-sandwich": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -3506,6 +3590,38 @@
    "restSeconds": 900
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/egg-drop-soup": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the broth",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Set the egg",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/egg-salad": {
   "cuisine": "American",
@@ -3710,6 +3826,44 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/hot-and-sour-soup": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the mushrooms",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the tofu",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Set the egg",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/hot-dogs": {
   "cuisine": "American",
@@ -4526,6 +4680,36 @@
   },
   "timingSource": "written"
  },
+ "midnight-snacks/air-fryer-pork-potstickers": {
+  "cuisine": "Chinese",
+  "method": "Air Fryer",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 360,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/air-fryer-samosa-hand-pies": {
   "cuisine": "Indian",
   "method": "Air Fryer",
@@ -5276,6 +5460,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "midnight-snacks/scallion-pancakes": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Rest the dough",
+     "seconds": 1200,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Cook first side",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, cook second side",
+     "seconds": 180,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/smores": {
   "cuisine": "American",
   "method": "Toaster Oven",
@@ -5395,6 +5611,36 @@
     }
    ],
    "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
+ "midnight-snacks/toaster-oven-honey-garlic-wings": {
+  "cuisine": "Chinese",
+  "method": "Toaster Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 425,
+    "seconds": 480
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, bake again",
+     "seconds": 900,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -5858,6 +6104,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/chinese-garlic-green-beans": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Heat the pan",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Blister the beans",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add the garlic",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/chocolate-frosting": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -6014,6 +6292,44 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/egg-fried-rice": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Scramble the eggs",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the vegetables",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Fry the rice",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Toss together",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "misc/elote-corn-cups": {
   "cuisine": "Mexican",
@@ -6453,6 +6769,26 @@
     }
    ],
    "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "misc/microwave-chinese-steamed-bok-choy": {
+  "cuisine": "Chinese",
+  "method": "Microwave",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 60
   },
   "timingSource": "written"
  },
@@ -7881,6 +8217,38 @@
   },
   "timingSource": "written"
  },
+ "supper/cashew-chicken": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the chicken",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add pepper",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Glaze",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/chicken-cacciatore": {
   "cuisine": "Italian",
   "method": "Slow Cooker",
@@ -8634,6 +9002,38 @@
   },
   "timingSource": "written"
  },
+ "supper/kung-pao-chicken": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Heat the pan",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the chicken",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Glaze with sauce",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/lamb-chops": {
   "cuisine": "Greek",
   "method": "Stovetop",
@@ -8765,6 +9165,38 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/ma-po-tofu": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Brown the pork",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the tofu",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/meatballs-in-tomato-sauce": {
   "cuisine": "Italian",
@@ -9733,6 +10165,26 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-char-siu-pork": {
+  "cuisine": "Chinese",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-chicken-and-rice-kabsa": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Slow Cooker",
@@ -9909,6 +10361,32 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-mongolian-beef": {
+  "cuisine": "Chinese",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken uncovered",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-pozole-rojo": {
   "cuisine": "Mexican",
   "method": "Slow Cooker",
@@ -9980,6 +10458,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/steamed-fish-with-ginger-and-scallion": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Steam the fish",
+     "seconds": 540,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/stuffed-peppers": {
   "cuisine": "American",
   "method": "Oven",
@@ -10009,6 +10507,42 @@
    "restSeconds": 600
   },
   "timingSource": "derived from steps"
+ },
+ "supper/sweet-and-sour-chicken-in-the-air-fryer": {
+  "cuisine": "Chinese",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/taco-skillet": {
   "cuisine": "Mexican",
@@ -10223,6 +10757,38 @@
    "restSeconds": 600
   },
   "timingSource": "derived from steps"
+ },
+ "supper/vegetable-lo-mein": {
+  "cuisine": "Chinese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Boil the noodles",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir-fry the vegetables",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Toss with noodles",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/vegetable-stir-fry": {
   "cuisine": "Chinese",
