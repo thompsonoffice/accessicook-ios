@@ -8227,6 +8227,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/colcannon": {
+  "cuisine": "Irish",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Boil the potatoes",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Soften the cabbage",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add the green onions",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/coleslaw": {
   "cuisine": "American",
   "method": "No-Cook",

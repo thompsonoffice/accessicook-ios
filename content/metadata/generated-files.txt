@@ -270,3 +270,4 @@ content/Accessicook/03-Supper/176-hawaiian-huli-huli-chicken.txt
 content/Accessicook/03-Supper/177-cajun-shrimp-and-sausage-sheet-pan.txt
 content/Accessicook/01-Breakfast/65-overnight-slow-cooker-steel-cut-oats.txt
 content/Accessicook/06-Misc/103-cheesy-broccoli-rice-casserole.txt
+content/Accessicook/06-Misc/104-colcannon.txt
