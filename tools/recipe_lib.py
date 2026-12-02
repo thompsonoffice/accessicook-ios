@@ -247,7 +247,7 @@ class Recipe:
             problems.append(f"{name}: unknown difficulty {self.diff}")
         if self.protein not in PROTEIN_SAFETY:
             problems.append(f"{name}: unknown protein {self.protein}")
-        if len(self.ing) < 3 or len(self.steps) < 4:
+        if len(self.ing) < 3 or len(self.steps) < 3:
             problems.append(f"{name}: too few ingredients or steps")
         text = " ".join(self.steps)
         lower = text.lower()

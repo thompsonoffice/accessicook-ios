@@ -2183,6 +2183,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/ricotta-lemon-pancakes": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Heat the pan",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook, first side",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, cook second side",
+     "seconds": 120,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/scrambled-eggs": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2312,6 +2344,113 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "desserts/affogato": {
+  "cuisine": "Italian",
+  "method": "No-Cook",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/almond-biscotti": {
+  "cuisine": "Italian",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake the log",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool the log",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Bake the slices, first side",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn the slices, bake again",
+     "seconds": 600,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/panna-cotta-with-berries": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soak the gelatin",
+     "seconds": 300,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Warm the cream",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Chill until set",
+     "seconds": 14400,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/tiramisu": {
+  "cuisine": "Italian",
+  "method": "No-Cook",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Chill",
+     "seconds": 21600,
+     "kind": "chill",
+     "note": "Covered, in the refrigerator."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/bbq-chicken-sandwich": {
   "cuisine": "American",
@@ -2915,6 +3054,44 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/italian-wedding-soup": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften vegetables",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the meatballs",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the pasta",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Wilt the greens",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/lentil-soup": {
   "cuisine": "American",
   "method": "Stovetop",
@@ -2992,6 +3169,38 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/pasta-e-fagioli": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften vegetables",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the soup",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the pasta",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/pasta-salad": {
   "cuisine": "Italian",
@@ -3129,6 +3338,58 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/slow-cooker-italian-beef-sandwiches": {
+  "cuisine": "Italian",
+  "method": "Slow Cooker",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Soak the shredded beef",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/slow-cooker-minestrone-with-tortellini": {
+  "cuisine": "Italian",
+  "method": "Slow Cooker",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add tortellini, cook on HIGH",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/spinach-salad": {
   "cuisine": "American",
@@ -3325,6 +3586,38 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/tuscan-white-bean-soup": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cook the kale",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/vegetable-soup": {
   "cuisine": "American",
@@ -3558,6 +3851,30 @@
    "restSeconds": 120
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/focaccia-pizza-squares": {
+  "cuisine": "Italian",
+  "method": "Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/frozen-burrito-reheat": {
   "cuisine": "Mexican",
@@ -4078,6 +4395,66 @@
   },
   "timingSource": "derived from steps"
  },
+ "midnight-snacks/toaster-oven-bruschetta-melts": {
+  "cuisine": "Italian",
+  "method": "Toaster Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Toast the bread",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Melt the topping",
+     "seconds": 240,
+     "kind": "cook",
+     "note": "Add tomatoes and cheese first."
+    }
+   ],
+   "restSeconds": 60
+  },
+  "timingSource": "written"
+ },
+ "midnight-snacks/toaster-oven-pizza-bagels": {
+  "cuisine": "Italian",
+  "method": "Toaster Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Toast the bagels",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake the pizzas",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/trail-mix": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -4103,6 +4480,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/air-fryer-arancini-bites": {
+  "cuisine": "Italian",
+  "method": "Air Fryer",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 600,
+     "kind": "cook",
+     "note": "Shake the basket gently halfway."
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
  },
  "misc/applesauce": {
   "cuisine": "American",
@@ -4856,6 +5257,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/oven-polenta-with-parmesan": {
+  "cuisine": "Italian",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 2400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir in butter and cheese, then bake",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
  "misc/pigs-in-a-blanket": {
   "cuisine": "American",
   "method": "Oven",
@@ -5439,6 +5870,42 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/air-fryer-chicken-parmesan-cutlets": {
+  "cuisine": "Italian",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry, first side",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, air fry second side",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    },
+    {
+     "label": "Melt the cheese",
+     "seconds": 120,
+     "kind": "cook",
+     "note": "Add sauce and mozzarella first."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/baby-back-ribs": {
   "cuisine": "American",
   "method": "Oven",
@@ -5522,6 +5989,42 @@
    "restSeconds": 300
   },
   "timingSource": "derived from steps"
+ },
+ "supper/baked-chicken-marsala": {
+  "cuisine": "Italian",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Cook the mushrooms",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 1500,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
  },
  "supper/baked-ham": {
   "cuisine": "American",
@@ -5884,6 +6387,82 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/cacio-e-pepe": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Boil the spaghetti",
+     "seconds": 540,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Toast the pepper",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/caprese-chicken": {
+  "cuisine": "Italian",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1080,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add tomato and cheese, bake",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
+ "supper/chicken-cacciatore": {
+  "cuisine": "Italian",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
+     "kind": "cook",
+     "note": "Lid closed. HIGH takes about 3 hours."
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "supper/chicken-fajitas": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -5939,6 +6518,38 @@
    "restSeconds": 180
   },
   "timingSource": "derived from steps"
+ },
+ "supper/chicken-piccata": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook, first side",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, cook second side",
+     "seconds": 180,
+     "kind": "flip",
+     "note": ""
+    },
+    {
+     "label": "Simmer the sauce",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/chicken-stir-fry": {
   "cuisine": "Chinese",
@@ -6136,6 +6747,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/eggplant-rollatini": {
+  "cuisine": "Italian",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Roast the eggplant",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake at 375 degrees F",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": "Lower the oven first."
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "supper/fettuccine-alfredo": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -6250,6 +6891,32 @@
    "restSeconds": 300
   },
   "timingSource": "derived from steps"
+ },
+ "supper/italian-sausage-and-white-beans": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Brown the sausage",
+     "seconds": 720,
+     "kind": "cook",
+     "note": "Turn every few minutes."
+    },
+    {
+     "label": "Simmer",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/lamb-chops": {
   "cuisine": "Greek",
@@ -6569,6 +7236,38 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/penne-alla-vodka": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the tomato paste",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the cream",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/pork-carnitas": {
   "cuisine": "Mexican",
@@ -6924,6 +7623,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/sheet-pan-gnocchi-with-vegetables": {
+  "cuisine": "Italian",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Roast",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir, then roast again",
+     "seconds": 720,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/sheet-pan-pizza": {
   "cuisine": "Italian",
   "method": "Oven",
@@ -7004,6 +7733,38 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/shrimp-scampi": {
+  "cuisine": "Italian",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the shrimp, first side",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn the shrimp",
+     "seconds": 120,
+     "kind": "flip",
+     "note": ""
+    },
+    {
+     "label": "Simmer with lemon",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/shrimp-stir-fry": {
   "cuisine": "Chinese",
   "method": "Stovetop",
@@ -7055,6 +7816,32 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/slow-cooker-bolognese": {
+  "cuisine": "Italian",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Brown the meat",
+     "seconds": 480,
+     "kind": "cook",
+     "note": "Stir and break up the meat."
+    },
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": "HIGH takes about 4 hours."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/spaghetti-and-meatballs": {
   "cuisine": "Italian",
