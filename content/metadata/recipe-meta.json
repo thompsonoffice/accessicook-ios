@@ -864,6 +864,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "baked-goods/madeleines": {
+  "cuisine": "French",
+  "method": "Oven",
+  "courses": [
+   "baked-goods"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Chill the batter",
+     "seconds": 1800,
+     "kind": "chill",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
  "baked-goods/molasses-cookies": {
   "cuisine": "American",
   "method": "Oven",
@@ -1933,6 +1963,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/croissant-breakfast-bake": {
+  "cuisine": "French",
+  "method": "Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Soak",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 2700,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "breakfast/dutch-baby": {
   "cuisine": "American",
   "method": "Oven",
@@ -2050,6 +2110,26 @@
    "restSeconds": 600
   },
   "timingSource": "derived from steps"
+ },
+ "breakfast/french-toast-souffl": {
+  "cuisine": "French",
+  "method": "Slow Cooker",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 10800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "breakfast/fried-eggs": {
   "cuisine": "American",
@@ -2510,6 +2590,30 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/quiche-lorraine": {
+  "cuisine": "French",
+  "method": "Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 375,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 2400,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "breakfast/ricotta-lemon-pancakes": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -2903,6 +3007,62 @@
   },
   "timingSource": "written"
  },
+ "desserts/chocolate-mousse": {
+  "cuisine": "French",
+  "method": "Microwave",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Melt the chocolate",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool the chocolate",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Chill",
+     "seconds": 7200,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/clafoutis-with-cherries": {
+  "cuisine": "French",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 2400,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 900
+  },
+  "timingSource": "written"
+ },
  "desserts/coconut-pandan-pudding": {
   "cuisine": "Thai",
   "method": "Stovetop",
@@ -2921,6 +3081,54 @@
     {
      "label": "Chill to set",
      "seconds": 7200,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/cr-me-br-l-e-style-custard-cups": {
+  "cuisine": "French",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 325,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Warm the cream",
+     "seconds": 120,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake in water bath",
+     "seconds": 2100,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Chill",
+     "seconds": 10800,
+     "kind": "chill",
+     "note": ""
+    },
+    {
+     "label": "Broil the sugar",
+     "seconds": 180,
+     "kind": "cook",
+     "note": "Listen for bubbling and pull it out right away."
+    },
+    {
+     "label": "Harden the top",
+     "seconds": 600,
      "kind": "chill",
      "note": ""
     }
@@ -3825,6 +4033,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/croque-monsieur-in-the-toaster-oven": {
+  "cuisine": "French",
+  "method": "Toaster Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Microwave the sauce",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/cucumber-tomato-salad": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -4002,6 +4240,32 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/french-lentil-salad": {
+  "cuisine": "French",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the lentils",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Let flavors soak in",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/fruit-salad": {
   "cuisine": "American",
@@ -4534,6 +4798,70 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "lunch/salade-ni-oise": {
+  "cuisine": "French",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Boil the potatoes",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Boil the green beans",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Boil the eggs",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/slow-cooker-french-onion-soup": {
+  "cuisine": "French",
+  "method": "Slow Cooker",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the onions on HIGH",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add broth, cook on HIGH",
+     "seconds": 7200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Melt the cheese",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "lunch/slow-cooker-italian-beef-sandwiches": {
   "cuisine": "Italian",
@@ -7010,6 +7338,36 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/gratin-dauphinois": {
+  "cuisine": "French",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Simmer the potatoes",
+     "seconds": 600,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 3600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
  },
  "misc/greek-baked-gigantes-beans": {
   "cuisine": "Greek",
@@ -10194,6 +10552,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/mussels-in-white-wine": {
+  "cuisine": "French",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the shallots",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Steam the mussels",
+     "seconds": 360,
+     "kind": "cook",
+     "note": "Shake the pot once."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/oyakodon": {
   "cuisine": "Japanese",
   "method": "Stovetop",
@@ -10717,6 +11101,44 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/ratatouille": {
+  "cuisine": "French",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Cook the eggplant",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Add zucchini and pepper",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer covered",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/roast-chicken": {
   "cuisine": "American",
   "method": "Oven",
@@ -11135,6 +11557,44 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-beef-bourguignon": {
+  "cuisine": "French",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Crisp the bacon",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Brown first batch",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Brown second batch",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-beef-curry": {
   "cuisine": "Indian",
   "method": "Slow Cooker",
@@ -11343,6 +11803,32 @@
     {
      "label": "Wilt the spinach",
      "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-coq-au-vin": {
+  "cuisine": "French",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 18000,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken on HIGH",
+     "seconds": 900,
      "kind": "cook",
      "note": ""
     }
