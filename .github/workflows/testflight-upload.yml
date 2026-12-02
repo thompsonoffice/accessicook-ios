@@ -1,4 +1,5 @@
-# Archives, signs (cloud-managed signing through the API key) and uploads the iPhone app to
+# Archives unsigned, lets Xcode sign at export with the API key (the team is at its
+# development certificate limit; never revoke certificates), and uploads the iPhone app to
 # App Store Connect for TestFlight. It never submits anything for App Review.
 #
 # It needs ALL of these (see docs/APP-STORE-SETUP.md):
@@ -52,10 +53,8 @@ jobs:
           mkdir -p "$RUNNER_TEMP/asc"
           printf '%s' "$ASC_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey_${ASC_KEY_ID}.p8"
 
-      - name: Archive (cloud-managed signing through the API key)
+      - name: Archive unsigned (signing happens at export)
         env:
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: |
           set -o pipefail
@@ -63,12 +62,14 @@ jobs:
             -project Accessicook.xcodeproj -scheme Accessicook -configuration Release \
             -destination "generic/platform=iOS" \
             -archivePath build/Accessicook.xcarchive \
-            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic \
-            CURRENT_PROJECT_VERSION="${{ inputs.build_number }}" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$RUNNER_TEMP/asc/AuthKey_${ASC_KEY_ID}.p8" \
-            -authenticationKeyID "$ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$ASC_ISSUER_ID" | xcbeautify
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            CURRENT_PROJECT_VERSION="${{ inputs.build_number }}" | xcbeautify
+
+      - name: Ad-hoc sign the archived app so export can re-sign it
+        run: |
+          for app in build/Accessicook.xcarchive/Products/Applications/*.app; do
+            codesign --force --deep --sign - "$app"
+          done
 
       - name: Export and upload to App Store Connect
         env:
