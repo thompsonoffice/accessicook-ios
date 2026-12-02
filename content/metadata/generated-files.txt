@@ -201,3 +201,17 @@ content/Accessicook/05-Midnight-Snacks/55-korean-scallion-pancake.txt
 content/Accessicook/05-Midnight-Snacks/56-tteokbokki.txt
 content/Accessicook/07-Desserts/25-korean-sweet-pancakes-with-brown-sugar.txt
 content/Accessicook/06-Misc/91-korean-sesame-spinach.txt
+content/Accessicook/03-Supper/155-jerk-chicken-thighs-in-the-air-fryer.txt
+content/Accessicook/03-Supper/156-slow-cooker-jamaican-curry-goat-or-lamb.txt
+content/Accessicook/03-Supper/157-slow-cooker-oxtail-stew.txt
+content/Accessicook/06-Misc/92-rice-and-peas.txt
+content/Accessicook/06-Misc/93-cuban-black-beans.txt
+content/Accessicook/03-Supper/158-cuban-mojo-pork.txt
+content/Accessicook/02-Lunch/86-toaster-oven-cuban-sandwich.txt
+content/Accessicook/06-Misc/94-air-fryer-plantains.txt
+content/Accessicook/05-Midnight-Snacks/57-jamaican-beef-patties.txt
+content/Accessicook/02-Lunch/87-trinidad-chickpea-curry-doubles-bowls.txt
+content/Accessicook/06-Misc/95-puerto-rican-arroz-con-gandules.txt
+content/Accessicook/03-Supper/159-caribbean-coconut-shrimp-in-the-air-fryer.txt
+content/Accessicook/07-Desserts/26-rum-free-caribbean-rum-cake.txt
+content/Accessicook/07-Desserts/27-coconut-sweet-potato-pudding.txt

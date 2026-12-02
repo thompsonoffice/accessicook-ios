@@ -3115,6 +3115,30 @@
   },
   "timingSource": "written"
  },
+ "desserts/coconut-sweet-potato-pudding": {
+  "cuisine": "Caribbean",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 4200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 1200
+  },
+  "timingSource": "written"
+ },
  "desserts/cr-me-br-l-e-style-custard-cups": {
   "cuisine": "French",
   "method": "Oven",
@@ -3543,6 +3567,42 @@
      "seconds": 10800,
      "kind": "cook",
      "note": "Stir once each hour."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/rum-free-caribbean-rum-cake": {
+  "cuisine": "Caribbean",
+  "method": "Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 325,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 3000,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Boil the glaze",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Soak and cool",
+     "seconds": 1800,
+     "kind": "rest",
+     "note": ""
     }
    ],
    "restSeconds": 0
@@ -5221,6 +5281,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/toaster-oven-cuban-sandwich": {
+  "cuisine": "Caribbean",
+  "method": "Toaster Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Flip, bake again",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/toaster-oven-halloumi-and-tomatoes": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Toaster Oven",
@@ -5346,6 +5436,32 @@
     },
     {
      "label": "Simmer",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "lunch/trinidad-chickpea-curry-doubles-bowls": {
+  "cuisine": "Caribbean",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the chickpeas",
      "seconds": 900,
      "kind": "cook",
      "note": ""
@@ -5964,6 +6080,48 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/jamaican-beef-patties": {
+  "cuisine": "Caribbean",
+  "method": "Oven",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Brown the beef",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the filling",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool the filling",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 1320,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/korean-air-fryer-chicken-wings": {
   "cuisine": "Korean",
@@ -6784,6 +6942,36 @@
   },
   "timingSource": "written"
  },
+ "misc/air-fryer-plantains": {
+  "cuisine": "Caribbean",
+  "method": "Air Fryer",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/air-fryer-spiced-cauliflower": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Air Fryer",
@@ -7326,6 +7514,26 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/cuban-black-beans": {
+  "cuisine": "Caribbean",
+  "method": "Slow Cooker",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "misc/cucumber-raita": {
   "cuisine": "Indian",
@@ -8198,6 +8406,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/puerto-rican-arroz-con-gandules": {
+  "cuisine": "Caribbean",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Cook the sofrito",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer covered",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
  "misc/queso": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -8290,6 +8524,26 @@
    "restSeconds": 600
   },
   "timingSource": "derived from steps"
+ },
+ "misc/rice-and-peas": {
+  "cuisine": "Caribbean",
+  "method": "Stovetop",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer covered",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
  },
  "misc/rice-pilaf": {
   "cuisine": "American",
@@ -9577,6 +9831,36 @@
   },
   "timingSource": "written"
  },
+ "supper/caribbean-coconut-shrimp-in-the-air-fryer": {
+  "cuisine": "Caribbean",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 240,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/carne-asada-skillet-strips": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -10165,6 +10449,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/cuban-mojo-pork": {
+  "cuisine": "Caribbean",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/egg-curry": {
   "cuisine": "Indian",
   "method": "Stovetop",
@@ -10565,6 +10869,42 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/jerk-chicken-thighs-in-the-air-fryer": {
+  "cuisine": "Caribbean",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 3600,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Air fry",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 480,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
   },
   "timingSource": "written"
  },
@@ -12299,6 +12639,26 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-jamaican-curry-goat-or-lamb": {
+  "cuisine": "Caribbean",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-japanese-beef-curry": {
   "cuisine": "Japanese",
   "method": "Slow Cooker",
@@ -12403,6 +12763,32 @@
     {
      "label": "Thicken uncovered",
      "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-oxtail-stew": {
+  "cuisine": "Caribbean",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 30600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add beans, cook on HIGH",
+     "seconds": 1800,
      "kind": "cook",
      "note": ""
     }
