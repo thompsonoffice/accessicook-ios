@@ -1623,6 +1623,30 @@
   },
   "timingSource": "derived from steps"
  },
+ "breakfast/blueberry-baked-oatmeal-cups": {
+  "cuisine": "American",
+  "method": "Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1320,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "breakfast/breakfast-burritos": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -2499,6 +2523,26 @@
   },
   "timingSource": "written"
  },
+ "breakfast/microwave-scrambled-egg-mug": {
+  "cuisine": "American",
+  "method": "Microwave",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Finish in the microwave",
+     "seconds": 60,
+     "kind": "stir",
+     "note": "Stir halfway."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "breakfast/microwave-upma": {
   "cuisine": "Indian",
   "method": "Microwave",
@@ -2583,6 +2627,26 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "breakfast/overnight-slow-cooker-steel-cut-oats": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 25200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "breakfast/pancakes": {
   "cuisine": "American",
@@ -2753,6 +2817,30 @@
   },
   "timingSource": "written"
  },
+ "breakfast/sheet-pan-pancake-squares": {
+  "cuisine": "American",
+  "method": "Oven",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
+ },
  "breakfast/smoked-salmon-bagel": {
   "cuisine": "American",
   "method": "No-Cook",
@@ -2913,6 +3001,30 @@
   },
   "timingSource": "written"
  },
+ "desserts/air-fryer-apple-hand-pies": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 360,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 540,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "desserts/air-fryer-churro-bites": {
   "cuisine": "Mexican",
   "method": "Air Fryer",
@@ -2934,6 +3046,36 @@
     }
    ],
    "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
+ "desserts/air-fryer-glazed-donut-holes": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 350,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -3619,6 +3761,44 @@
   },
   "timingSource": "written"
  },
+ "desserts/microwave-peanut-brittle": {
+  "cuisine": "American",
+  "method": "Microwave",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave the syrup",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add peanuts",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add butter",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Cool until hard",
+     "seconds": 900,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "desserts/mochi-ice-cream-sandwich-bites": {
   "cuisine": "Japanese",
   "method": "No-Cook",
@@ -3668,6 +3848,26 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/pumpkin-spice-microwave-mug-cake": {
+  "cuisine": "American",
+  "method": "Microwave",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 90,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
   },
   "timingSource": "written"
  },
@@ -3727,6 +3927,78 @@
   },
   "timingSource": "written"
  },
+ "desserts/slow-cooker-chocolate-lava-cake": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Whisk the pudding",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Slow cook on HIGH",
+     "seconds": 9000,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 900
+  },
+  "timingSource": "written"
+ },
+ "desserts/slow-cooker-peach-cobbler": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on HIGH",
+     "seconds": 9000,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/southern-banana-pudding": {
+  "cuisine": "American",
+  "method": "No-Cook",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Whisk the pudding",
+     "seconds": 120,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Chill",
+     "seconds": 14400,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "desserts/tiramisu": {
   "cuisine": "Italian",
   "method": "No-Cook",
@@ -3744,6 +4016,30 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/toaster-oven-chocolate-chip-cookie-for-two": {
+  "cuisine": "American",
+  "method": "Toaster Oven",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 350,
+    "seconds": 480
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
   },
   "timingSource": "written"
  },
@@ -5308,6 +5604,26 @@
   },
   "timingSource": "written"
  },
+ "lunch/slow-cooker-split-pea-and-ham-soup": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "lunch/sopa-de-fideo": {
   "cuisine": "Mexican",
   "method": "Stovetop",
@@ -5607,6 +5923,30 @@
     }
    ],
    "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
+ "lunch/toaster-oven-open-face-tuna-melts": {
+  "cuisine": "American",
+  "method": "Toaster Oven",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -6053,6 +6393,36 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/buffalo-cauliflower-bites": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 390,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 360,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/cereal-and-milk": {
   "cuisine": "American",
@@ -6928,6 +7298,26 @@
   },
   "timingSource": "written"
  },
+ "midnight-snacks/slow-cooker-hot-chocolate": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 7200,
+     "kind": "stir",
+     "note": "Whisk every 30 minutes."
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/smores": {
   "cuisine": "American",
   "method": "Toaster Oven",
@@ -7279,6 +7669,36 @@
   },
   "timingSource": "written"
  },
+ "misc/air-fryer-baked-potatoes": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 1200,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/air-fryer-plantains": {
   "cuisine": "Caribbean",
   "method": "Air Fryer",
@@ -7322,6 +7742,42 @@
     "seconds": 300
    },
    "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Shake, air fry again",
+     "seconds": 420,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "misc/air-fryer-sweet-potato-fries": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Soak",
+     "seconds": 600,
+     "kind": "soak",
+     "note": ""
+    },
     {
      "label": "Air fry",
      "seconds": 480,
@@ -7688,6 +8144,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/cheesy-broccoli-rice-casserole": {
+  "cuisine": "American",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 350,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1800,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
+  },
+  "timingSource": "written"
  },
  "misc/chinese-garlic-green-beans": {
   "cuisine": "Chinese",
@@ -8609,6 +9089,26 @@
   },
   "timingSource": "written"
  },
+ "misc/microwave-steamed-green-beans": {
+  "cuisine": "American",
+  "method": "Microwave",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 240,
+     "kind": "stir",
+     "note": "Stir halfway."
+    }
+   ],
+   "restSeconds": 60
+  },
+  "timingSource": "written"
+ },
  "misc/miso-glazed-eggplant": {
   "cuisine": "Japanese",
   "method": "Oven",
@@ -9191,6 +9691,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/slow-cooker-apple-butter": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken uncovered",
+     "seconds": 7200,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/slow-cooker-charro-beans": {
   "cuisine": "Mexican",
   "method": "Slow Cooker",
@@ -9211,6 +9737,26 @@
      "seconds": 900,
      "kind": "cook",
      "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "misc/slow-cooker-mac-and-cheese": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 9000,
+     "kind": "stir",
+     "note": "Stir every 30 minutes."
     }
    ],
    "restSeconds": 0
@@ -9323,6 +9869,30 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "misc/toaster-oven-baked-sweet-potato": {
+  "cuisine": "American",
+  "method": "Toaster Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 480
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 2700,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "misc/tzatziki": {
   "cuisine": "Greek",
@@ -9449,6 +10019,36 @@
   },
   "timingSource": "written"
  },
+ "supper/air-fryer-chicken-tenders": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/air-fryer-fish-tacos": {
   "cuisine": "Mexican",
   "method": "Air Fryer",
@@ -9530,6 +10130,60 @@
     }
    ],
    "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
+ "supper/air-fryer-pork-chops": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 360,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 180
+  },
+  "timingSource": "written"
+ },
+ "supper/air-fryer-salmon-bites": {
+  "cuisine": "American",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 400,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 420,
+     "kind": "stir",
+     "note": "Shake halfway."
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -10173,6 +10827,42 @@
      "label": "Toast the pepper",
      "seconds": 60,
      "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/cajun-shrimp-and-sausage-sheet-pan": {
+  "cuisine": "American",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Roast potatoes",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add corn and sausage",
+     "seconds": 600,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add shrimp",
+     "seconds": 480,
+     "kind": "cook",
      "note": ""
     }
    ],
@@ -11179,6 +11869,42 @@
     {
      "label": "Simmer the beef",
      "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/hawaiian-huli-huli-chicken": {
+  "cuisine": "American",
+  "method": "Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 425,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Marinate",
+     "seconds": 3600,
+     "kind": "soak",
+     "note": "In the refrigerator."
+    },
+    {
+     "label": "Bake",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Glaze, bake again",
+     "seconds": 600,
      "kind": "cook",
      "note": ""
     }
@@ -12798,6 +13524,32 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-beef-stew": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Add peas",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-bolognese": {
   "cuisine": "Italian",
   "method": "Slow Cooker",
@@ -12861,6 +13613,32 @@
     }
    ],
    "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-chicken-and-dumplings": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Dumplings on HIGH",
+     "seconds": 3600,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -13270,6 +14048,32 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-pot-roast-with-gravy": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Make gravy on HIGH",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-pozole-rojo": {
   "cuisine": "Mexican",
   "method": "Slow Cooker",
@@ -13287,6 +14091,26 @@
     }
    ],
    "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-pulled-chicken-bbq": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 14400,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -13308,6 +14132,32 @@
     {
      "label": "Add pepper",
      "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/slow-cooker-turkey-chili": {
+  "cuisine": "American",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Brown the turkey",
+     "seconds": 480,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 21600,
      "kind": "cook",
      "note": ""
     }
@@ -13670,6 +14520,30 @@
     }
    ],
    "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/toaster-oven-meatloaf-minis": {
+  "cuisine": "American",
+  "method": "Toaster Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 375,
+    "seconds": 480
+   },
+   "stages": [
+    {
+     "label": "Bake",
+     "seconds": 1500,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 300
   },
   "timingSource": "written"
  },
