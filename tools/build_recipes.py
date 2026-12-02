@@ -295,6 +295,7 @@ def main():
     META.write_text(json.dumps(dict(sorted(meta.items())), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     counts = {course: next_number[course] for course in next_number}
     print(f"wrote {len(recipes)} new recipes; {len(meta)} recipes have metadata; pages per course: {counts}")
+    book.main()
 
 
 if __name__ == "__main__":
