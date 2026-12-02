@@ -2242,6 +2242,32 @@
   },
   "timingSource": "written"
  },
+ "breakfast/japanese-rolled-omelet-squares": {
+  "cuisine": "Japanese",
+  "method": "Microwave",
+  "courses": [
+   "breakfast"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Stir, microwave again",
+     "seconds": 60,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 60
+  },
+  "timingSource": "written"
+ },
  "breakfast/manakish-zaatar-flatbread": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Oven",
@@ -2976,6 +3002,46 @@
     {
      "label": "Freeze until solid",
      "seconds": 18000,
+     "kind": "chill",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "desserts/matcha-mug-cake": {
+  "cuisine": "Japanese",
+  "method": "Microwave",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 60,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 120
+  },
+  "timingSource": "written"
+ },
+ "desserts/mochi-ice-cream-sandwich-bites": {
+  "cuisine": "Japanese",
+  "method": "No-Cook",
+  "courses": [
+   "desserts"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Freeze until firm",
+     "seconds": 7200,
      "kind": "chill",
      "note": ""
     }
@@ -4040,6 +4106,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "lunch/onigiri-rice-balls": {
+  "cuisine": "Japanese",
+  "method": "Stovetop",
+  "courses": [
+   "lunch"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the rice",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 600
+  },
+  "timingSource": "written"
+ },
  "lunch/pasta-e-fagioli": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -4680,6 +4766,36 @@
   },
   "timingSource": "written"
  },
+ "midnight-snacks/air-fryer-gyoza": {
+  "cuisine": "Japanese",
+  "method": "Air Fryer",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "midnight-snacks/air-fryer-pork-potstickers": {
   "cuisine": "Chinese",
   "method": "Air Fryer",
@@ -4883,6 +4999,26 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "midnight-snacks/edamame-with-sea-salt": {
+  "cuisine": "Japanese",
+  "method": "Microwave",
+  "courses": [
+   "midnight-snacks"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Microwave",
+     "seconds": 240,
+     "kind": "stir",
+     "note": "Stir halfway."
+    }
+   ],
+   "restSeconds": 60
+  },
+  "timingSource": "written"
  },
  "midnight-snacks/english-muffin-pizzas": {
   "cuisine": "Italian",
@@ -6592,6 +6728,26 @@
   },
   "timingSource": "derived from steps"
  },
+ "misc/japanese-cucumber-salad": {
+  "cuisine": "Japanese",
+  "method": "No-Cook",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Salt the cucumbers",
+     "seconds": 600,
+     "kind": "rest",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "misc/jeera-rice": {
   "cuisine": "Indian",
   "method": "Stovetop",
@@ -6789,6 +6945,36 @@
     }
    ],
    "restSeconds": 60
+  },
+  "timingSource": "written"
+ },
+ "misc/miso-glazed-eggplant": {
+  "cuisine": "Japanese",
+  "method": "Oven",
+  "courses": [
+   "misc"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Oven",
+    "temperatureF": 400,
+    "seconds": 900
+   },
+   "stages": [
+    {
+     "label": "Roast cut side down",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Glaze and roast",
+     "seconds": 300,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
   },
   "timingSource": "written"
  },
@@ -8319,6 +8505,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/chicken-katsu-in-the-air-fryer": {
+  "cuisine": "Japanese",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 380,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Air fry",
+     "seconds": 360,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn, air fry again",
+     "seconds": 360,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 180
+  },
+  "timingSource": "written"
+ },
  "supper/chicken-korma": {
   "cuisine": "Indian",
   "method": "Stovetop",
@@ -8896,6 +9112,32 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/gyudon-beef-bowl": {
+  "cuisine": "Japanese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Simmer the beef",
+     "seconds": 240,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/honey-mustard-chicken": {
   "cuisine": "American",
   "method": "Oven",
@@ -8971,6 +9213,44 @@
      "label": "Simmer",
      "seconds": 600,
      "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/japanese-chicken-curry": {
+  "cuisine": "Japanese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Soften the onion",
+     "seconds": 300,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Brown the chicken",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Simmer the vegetables",
+     "seconds": 1200,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken with roux",
+     "seconds": 300,
+     "kind": "stir",
      "note": ""
     }
    ],
@@ -9299,6 +9579,32 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/oyakodon": {
+  "cuisine": "Japanese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Simmer the chicken",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Set the egg, covered",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  },
  "supper/palak-paneer": {
   "cuisine": "Indian",
@@ -9823,6 +10129,36 @@
   },
   "timingSource": "derived from steps"
  },
+ "supper/salmon-teriyaki-in-the-toaster-oven": {
+  "cuisine": "Japanese",
+  "method": "Toaster Oven",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Toaster Oven",
+    "temperatureF": 400,
+    "seconds": 480
+   },
+   "stages": [
+    {
+     "label": "Simmer the glaze",
+     "seconds": 180,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Bake",
+     "seconds": 720,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/sausage-and-peppers": {
   "cuisine": "Italian",
   "method": "Stovetop",
@@ -10341,6 +10677,32 @@
   },
   "timingSource": "written"
  },
+ "supper/slow-cooker-japanese-beef-curry": {
+  "cuisine": "Japanese",
+  "method": "Slow Cooker",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Slow cook on LOW",
+     "seconds": 28800,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Thicken with roux on HIGH",
+     "seconds": 900,
+     "kind": "cook",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
  "supper/slow-cooker-lamb-tagine": {
   "cuisine": "Arabic and Middle Eastern",
   "method": "Slow Cooker",
@@ -10848,5 +11210,73 @@
    "restSeconds": 0
   },
   "timingSource": "derived from steps"
+ },
+ "supper/yaki-udon": {
+  "cuisine": "Japanese",
+  "method": "Stovetop",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": null,
+   "stages": [
+    {
+     "label": "Loosen the noodles",
+     "seconds": 120,
+     "kind": "soak",
+     "note": ""
+    },
+    {
+     "label": "Stir-fry the vegetables",
+     "seconds": 240,
+     "kind": "stir",
+     "note": ""
+    },
+    {
+     "label": "Toss with udon",
+     "seconds": 180,
+     "kind": "stir",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
+ },
+ "supper/yakitori-chicken-skewers-in-the-air-fryer": {
+  "cuisine": "Japanese",
+  "method": "Air Fryer",
+  "courses": [
+   "supper"
+  ],
+  "timing": {
+   "preheat": {
+    "appliance": "Air Fryer",
+    "temperatureF": 375,
+    "seconds": 300
+   },
+   "stages": [
+    {
+     "label": "Simmer the sauce",
+     "seconds": 300,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Air fry",
+     "seconds": 480,
+     "kind": "cook",
+     "note": ""
+    },
+    {
+     "label": "Turn and brush, air fry again",
+     "seconds": 360,
+     "kind": "flip",
+     "note": ""
+    }
+   ],
+   "restSeconds": 0
+  },
+  "timingSource": "written"
  }
 }
